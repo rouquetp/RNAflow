@@ -152,7 +152,7 @@ Folders:
 
 ### Samplesheet
 
-First, prepare a samplesheet with your input data that looks as follows (an example is available at ```/shared/space2/laporte/labo6_laporte1/Christophe/RNAseq_pipeline/reference/samplesheet_example.csv```) :
+First, prepare a samplesheet with your input data that looks as follows (an example is available at ```/shared/space2/laporte/labo6_laporte1/Rouquet/RNAseq_pipeline/reference/samplesheet_example.csv```) :
 
 Samples can be from different sequencing batch, OUTRIDER should correct this biais. However, sequencing technique have to be similar and limiting the diversity of sequencing batch would improve the results.
 
@@ -207,7 +207,7 @@ The user will be asked to enter the following parameters in order to run all the
   
 * ```workdir```: working directory path, will create and contain all outputs. Input example: ```/shared/mendel/projects/T01_NGS/03_Analysis/Myocapture```
   
-* ```input_fastq_folder```: raw fastq files directory path. Input example: ```/shared/space2/laporte/labo6_laporte1/Christophe/RNAseq_pipeline/rawdata```
+* ```input_fastq_folder```: raw fastq files directory path. Input example: ```/shared/space2/laporte/labo6_laporte1/Rouquet/RNAseq_pipeline/rawdata```
 
 * ```samplesheet```: samplesheet (.csv format) filepath. See samplesheet example in [Samplesheet](#samplesheet). Input example: ```/shared/mendel/projects/T01_NGS/03_Analysis/PIPELINE/TEST/test_samplesheet.csv```
 
