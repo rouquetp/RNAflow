@@ -1,0 +1,910 @@
+"","Package","LibPath","Version","Priority","Depends","Imports","LinkingTo","Suggests","Enhances","License","License_is_FOSS","License_restricts_use","OS_type","MD5sum","NeedsCompilation","Built"
+"annotables","annotables","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.0",NA,"R (>= 3.5.0)","tibble",NA,"devtools, dplyr, knitr, rlang, rmarkdown, whisker, yaml",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"annotate","annotate","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.76.0",NA,"R (>= 2.10), AnnotationDbi (>= 1.27.5), XML","Biobase, DBI, xtable, graphics, utils, stats, methods,
+BiocGenerics (>= 0.13.8), httr",NA,"hgu95av2.db, genefilter, Biostrings (>= 2.25.10), IRanges,
+rae230a.db, rae230aprobe, tkWidgets, GO.db, org.Hs.eg.db,
+org.Mm.eg.db, humanCHRLOC, Rgraphviz, RUnit,",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"AnnotationDbi","AnnotationDbi","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.60.0",NA,"R (>= 2.7.0), methods, utils, stats4, BiocGenerics (>=
+0.29.2), Biobase (>= 1.17.0), IRanges","DBI, RSQLite, S4Vectors (>= 0.9.25), stats, KEGGREST",NA,"hgu95av2.db, GO.db, org.Sc.sgd.db, org.At.tair.db, RUnit,
+TxDb.Hsapiens.UCSC.hg19.knownGene, org.Hs.eg.db, reactome.db,
+AnnotationForge, graph, EnsDb.Hsapiens.v75, BiocStyle, knitr",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"AnnotationFilter","AnnotationFilter","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.22.0",NA,"R (>= 3.4.0)","utils, methods, GenomicRanges, lazyeval",NA,"BiocStyle, knitr, testthat, RSQLite, org.Hs.eg.db, rmarkdown",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"AnnotationHub","AnnotationHub","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.6.0",NA,"BiocGenerics (>= 0.15.10), BiocFileCache (>= 1.5.1)","utils, methods, grDevices, RSQLite, BiocManager, BiocVersion,
+curl, rappdirs, AnnotationDbi (>= 1.31.19), S4Vectors,
+interactiveDisplayBase, httr, yaml, dplyr",NA,"IRanges, GenomicRanges, GenomeInfoDb, VariantAnnotation,
+Rsamtools, rtracklayer, BiocStyle, knitr, AnnotationForge,
+rBiopaxParser, RUnit, GenomicFeatures, MSnbase, mzR,
+Biostrings, SummarizedExperiment, ExperimentHub, gdsfmt,
+rmarkdown, HubPub","AnnotationHubData","Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"askpass","askpass","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1",NA,NA,"sys (>= 2.1)",NA,"testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"assertthat","assertthat","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.1",NA,NA,"tools",NA,"testthat, covr",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.0"
+"backports","backports","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.1",NA,"R (>= 3.0.0)",NA,NA,NA,NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"base","base","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,NA,NA,"methods",NA,"Part of R 4.2.1",NA,NA,NA,NA,NA,"4.2.1"
+"base64enc","base64enc","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1-3",NA,"R (>= 2.9.0)",NA,NA,NA,"png","GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"BBmisc","BBmisc","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.13",NA,NA,"checkmate (>= 1.8.0), data.table, methods, stats, utils",NA,"codetools, microbenchmark, testthat",NA,"BSD_2_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"beeswarm","beeswarm","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.0",NA,NA,"stats, graphics, grDevices, utils",NA,NA,NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"BH","BH","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.81.0-1",NA,NA,NA,NA,NA,NA,"BSL-1.0",NA,NA,NA,NA,"no","4.2.1"
+"Biobase","Biobase","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.58.0",NA,"R (>= 2.10), BiocGenerics (>= 0.27.1), utils","methods",NA,"tools, tkWidgets, ALL, RUnit, golubEsets, BiocStyle, knitr",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"BiocFileCache","BiocFileCache","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.6.0",NA,"R (>= 3.4.0), dbplyr (>= 1.0.0)","methods, stats, utils, dplyr, RSQLite, DBI, rappdirs,
+filelock, curl, httr",NA,"testthat, knitr, BiocStyle, rmarkdown, rtracklayer",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"BiocGenerics","BiocGenerics","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.44.0",NA,"R (>= 4.0.0), methods, utils, graphics, stats","methods, utils, graphics, stats",NA,"Biobase, S4Vectors, IRanges, GenomicRanges, DelayedArray,
+Biostrings, Rsamtools, AnnotationDbi, affy, affyPLM, DESeq2,
+flowClust, MSnbase, annotate, RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"BiocIO","BiocIO","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8.0",NA,"R (>= 4.0)","BiocGenerics, S4Vectors, methods, tools",NA,"testthat, knitr, rmarkdown, BiocStyle",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"BiocManager","BiocManager","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.30.20",NA,NA,"utils",NA,"BiocVersion, remotes, rmarkdown, testthat, withr, curl, knitr",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"BiocParallel","BiocParallel","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.32.5",NA,"methods, R (>= 3.5.0)","stats, utils, futile.logger, parallel, snow, codetools","BH, cpp11","BiocGenerics, tools, foreach, BatchJobs, BBmisc, doParallel,
+Rmpi, GenomicRanges, RNAseqData.HNRNPC.bam.chr14,
+TxDb.Hsapiens.UCSC.hg19.knownGene, VariantAnnotation,
+Rsamtools, GenomicAlignments, ShortRead, RUnit, BiocStyle,
+knitr, batchtools, data.table",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"BiocStyle","BiocStyle","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.26.0",NA,NA,"bookdown, knitr (>= 1.30), rmarkdown (>= 1.2), stats, utils,
+yaml, BiocManager",NA,"BiocGenerics, RUnit, htmltools",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"BiocVersion","BiocVersion","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.16.0",NA,"R (>= 4.2.0)",NA,NA,NA,NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"biomaRt","biomaRt","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.54.0",NA,"methods","utils, XML (>= 3.99-0.7), AnnotationDbi, progress, stringr,
+httr, digest, BiocFileCache, rappdirs, xml2",NA,"BiocStyle, knitr, mockery, rmarkdown, testthat, webmockr",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"Biostrings","Biostrings","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.66.0",NA,"R (>= 4.0.0), methods, BiocGenerics (>= 0.37.0), S4Vectors (>=
+0.27.12), IRanges (>= 2.31.2), XVector (>= 0.37.1),
+GenomeInfoDb","methods, utils, grDevices, graphics, stats, crayon","S4Vectors, IRanges, XVector","BSgenome (>= 1.13.14), BSgenome.Celegans.UCSC.ce2 (>=
+1.3.11), BSgenome.Dmelanogaster.UCSC.dm3 (>= 1.3.11),
+BSgenome.Hsapiens.UCSC.hg18, drosophila2probe, hgu95av2probe,
+hgu133aprobe, GenomicFeatures (>= 1.3.14), hgu95av2cdf, affy
+(>= 1.41.3), affydata (>= 1.11.5), RUnit","Rmpi","Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"biovizBase","biovizBase","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.46.0",NA,"R (>= 3.5.0), methods","grDevices, stats, scales, Hmisc, RColorBrewer, dichromat,
+BiocGenerics, S4Vectors (>= 0.23.19), IRanges (>= 1.99.28),
+GenomeInfoDb (>= 1.5.14), GenomicRanges (>= 1.23.21),
+SummarizedExperiment, Biostrings (>= 2.33.11), Rsamtools (>=
+1.17.28), GenomicAlignments (>= 1.1.16), GenomicFeatures (>=
+1.21.19), AnnotationDbi, VariantAnnotation (>= 1.11.4),
+ensembldb (>= 1.99.13), AnnotationFilter (>= 0.99.8), rlang",NA,"BSgenome.Hsapiens.UCSC.hg19,
+TxDb.Hsapiens.UCSC.hg19.knownGene, BSgenome, rtracklayer,
+EnsDb.Hsapiens.v75, RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"bit","bit","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.0.5",NA,"R (>= 2.9.2)",NA,NA,"testthat (>= 0.11.0), roxygen2, knitr, rmarkdown,
+microbenchmark, bit64 (>= 4.0.0), ff (>= 4.0.0)",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"bit64","bit64","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.0.5",NA,"R (>= 3.0.1), bit (>= 4.0.0), utils, methods, stats",NA,NA,NA,NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"bitops","bitops","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0-7",NA,NA,NA,NA,NA,NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"blob","blob","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.3",NA,NA,"methods, rlang, vctrs (>= 0.2.1)",NA,"covr, crayon, pillar (>= 1.2.1), testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"bookdown","bookdown","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.33",NA,"R (>= 3.5.0)","htmltools (>= 0.3.6), knitr (>= 1.38), rmarkdown (>= 2.14),
+jquerylib, xfun (>= 0.29), tinytex (>= 0.12), yaml (>= 2.1.19)",NA,"bslib (>= 0.2.4), downlit (>= 0.4.0), htmlwidgets, jsonlite,
+rstudioapi, miniUI, rsconnect (>= 0.4.3), servr (>= 0.13),
+shiny, tibble, testit (>= 0.9), tufte, xml2, webshot, testthat
+(>= 3.1.0), withr (>= 2.3.0)",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"boot","boot","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3-28.1","recommended","R (>= 3.0.0), graphics, stats",NA,NA,"MASS, survival",NA,"Unlimited",NA,NA,NA,NA,"no","4.2.1"
+"brew","brew","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0-8",NA,NA,NA,NA,"testthat (>= 3.0.0)",NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"brio","brio","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.3",NA,NA,NA,NA,"covr, testthat (>= 2.1.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"broom","broom","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.4",NA,"R (>= 3.5)","backports, dplyr (>= 1.0.0), ellipsis, generics (>= 0.0.2),
+glue, lifecycle, purrr, rlang, stringr, tibble (>= 3.0.0),
+tidyr (>= 1.0.0)",NA,"AER, AUC, bbmle, betareg, biglm, binGroup, boot, btergm (>=
+1.10.6), car, carData, caret, cluster, cmprsk, coda, covr, drc,
+e1071, emmeans, epiR, ergm (>= 3.10.4), fixest (>= 0.9.0), gam
+(>= 1.15), gee, geepack, ggplot2, glmnet, glmnetUtils, gmm,
+Hmisc, irlba, interp, joineRML, Kendall, knitr, ks, Lahman,
+lavaan, leaps, lfe, lm.beta, lme4, lmodel2, lmtest (>= 0.9.38),
+lsmeans, maps, maptools, margins, MASS, mclust, mediation,
+metafor, mfx, mgcv, mlogit, modeldata, modeltests, muhaz,
+multcomp, network, nnet, orcutt (>= 2.2), ordinal, plm, poLCA,
+psych, quantreg, rgeos, rmarkdown, robust, robustbase, rsample,
+sandwich, sp, spdep (>= 1.1), spatialreg, speedglm, spelling,
+survey, survival, systemfit, testthat (>= 2.1.0), tseries,
+vars, zoo",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"BSgenome","BSgenome","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.66.3",NA,"R (>= 2.8.0), methods, BiocGenerics (>= 0.13.8), S4Vectors (>=
+0.17.28), IRanges (>= 2.13.16), GenomeInfoDb (>= 1.25.6),
+GenomicRanges (>= 1.31.10), Biostrings (>= 2.47.6), rtracklayer
+(>= 1.39.7)","methods, utils, stats, matrixStats, BiocGenerics, S4Vectors,
+IRanges, XVector (>= 0.29.3), GenomeInfoDb, GenomicRanges,
+Biostrings, Rsamtools, rtracklayer",NA,"BiocManager, Biobase, BSgenome.Celegans.UCSC.ce2,
+BSgenome.Hsapiens.UCSC.hg38,
+BSgenome.Hsapiens.UCSC.hg38.masked,
+BSgenome.Mmusculus.UCSC.mm10, BSgenome.Rnorvegicus.UCSC.rn5,
+BSgenome.Scerevisiae.UCSC.sacCer1,
+BSgenome.Hsapiens.NCBI.GRCh38,
+TxDb.Hsapiens.UCSC.hg38.knownGene,
+TxDb.Mmusculus.UCSC.mm10.knownGene,
+SNPlocs.Hsapiens.dbSNP144.GRCh38,
+XtraSNPlocs.Hsapiens.dbSNP144.GRCh38, hgu95av2probe, RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"BSgenome.Hsapiens.UCSC.hg38","BSgenome.Hsapiens.UCSC.hg38","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.5",NA,"R (>= 4.2.0), GenomeInfoDb (>= 1.34.9), BSgenome (>= 1.66.2)",NA,NA,NA,NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"bslib","bslib","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.1",NA,"R (>= 2.10)","grDevices, htmltools (>= 0.5.2), jsonlite, sass (>= 0.4.0),
+jquerylib (>= 0.1.3), rlang",NA,"shiny (>= 1.6.0), rmarkdown (>= 2.7), thematic, knitr,
+testthat, withr, rappdirs, curl, magrittr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"ca","ca","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.71.1",NA,"R (>= 3.0.0)",NA,NA,"rgl (>= 0.64-10), vcd",NA,"GPL",NA,NA,NA,NA,"no","4.2.1"
+"cachem","cachem","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.6",NA,NA,"rlang, fastmap",NA,"testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"callr","callr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.7.3",NA,"R (>= 3.4)","processx (>= 3.6.1), R6, utils",NA,"asciicast, cli (>= 1.1.0), covr, mockery, ps, rprojroot,
+spelling, testthat (>= 3.0.0), withr (>= 2.3.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"caret","caret","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","6.0-92",NA,"ggplot2, lattice (>= 0.20), R (>= 3.2.0)","e1071, foreach, grDevices, methods, ModelMetrics (>= 1.2.2.2),
+nlme, plyr, pROC, recipes (>= 0.1.10), reshape2, stats, stats4,
+utils, withr (>= 2.0.0)",NA,"BradleyTerry2, covr, Cubist, dplyr, earth (>= 2.2-3),
+ellipse, fastICA, gam (>= 1.15), ipred, kernlab, klaR, knitr,
+MASS, Matrix, mda, mgcv, mlbench, MLmetrics, nnet, pamr, party
+(>= 0.9-99992), pls, proxy, randomForest, RANN, rmarkdown,
+rpart, spls, subselect, superpc, testthat (>= 0.9.1), themis
+(>= 0.1.3)",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"cellranger","cellranger","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.0",NA,"R (>= 3.0.0)","rematch, tibble",NA,"covr, testthat (>= 1.0.0), knitr, rmarkdown",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"checkmate","checkmate","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.0",NA,"R (>= 3.0.0)","backports (>= 1.1.0), utils",NA,"R6, fastmatch, data.table (>= 1.9.8), devtools, ggplot2,
+knitr, magrittr, microbenchmark, rmarkdown, testthat (>=
+3.0.4), tinytest (>= 1.1.0), tibble",NA,"BSD_3_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"class","class","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","7.3-20",NA,"R (>= 3.0.0), stats, utils","MASS",NA,NA,NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.0"
+"cli","cli","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.6.0",NA,"R (>= 3.4)","utils",NA,"callr, covr, crayon, digest, glue (>= 1.6.0), grDevices,
+htmltools, htmlwidgets, knitr, methods, mockery, processx, ps
+(>= 1.3.4.9000), rlang (>= 1.0.2.9003), rmarkdown, rprojroot,
+rstudioapi, testthat, tibble, whoami, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"clipr","clipr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.8.0",NA,NA,"utils",NA,"covr, knitr, rmarkdown, rstudioapi (>= 0.5), testthat (>=
+2.0.0)",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"cluster","cluster","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.4","recommended","R (>= 3.5.0)","graphics, grDevices, stats, utils",NA,"MASS, Matrix",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"codetools","codetools","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2-19","recommended","R (>= 2.1)",NA,NA,NA,NA,"GPL",NA,NA,NA,NA,"no","4.2.1"
+"colorspace","colorspace","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1-0",NA,"R (>= 3.0.0), methods","graphics, grDevices, stats",NA,"datasets, utils, KernSmooth, MASS, kernlab, mvtnorm, vcd,
+tcltk, shiny, shinyjs, ggplot2, dplyr, scales, grid, png, jpeg,
+knitr, rmarkdown, RColorBrewer, rcartocolor, scico, viridis,
+wesanderson",NA,"BSD_3_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"commonmark","commonmark","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8.1",NA,NA,NA,NA,"curl, testthat, xml2",NA,"BSD_2_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"compiler","compiler","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,NA,NA,NA,NA,"Part of R 4.2.1",NA,NA,NA,NA,NA,"4.2.1"
+"conflicted","conflicted","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.0",NA,"R (>= 3.2)","cli (>= 3.4.0), memoise, rlang (>= 1.0.0)",NA,"callr, covr, dplyr, Matrix, methods, pkgload, testthat (>=
+3.0.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"covr","covr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.6.2",NA,"R (>= 3.1.0), methods","digest, stats, utils, jsonlite, rex, httr, crayon, withr (>=
+1.0.2), yaml",NA,"R6, curl, knitr, rmarkdown, htmltools, DT (>= 0.2), testthat,
+rlang, rstudioapi (>= 0.2), xml2 (>= 1.0.0), parallel, memoise,
+mockery, covr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"cowplot","cowplot","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.1",NA,"R (>= 3.5.0)","ggplot2 (> 2.2.1), grid, gtable, grDevices, methods, rlang,
+scales",NA,"Cairo, covr, dplyr, forcats, gridGraphics (>= 0.4-0), knitr,
+lattice, magick, maps, PASWR, patchwork, rmarkdown, ragg,
+testthat (>= 1.0.0), tidyr, vdiffr (>= 0.3.0), VennDiagram",NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"cpp11","cpp11","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.3",NA,NA,NA,NA,"bench, brio, callr, cli, covr, decor, desc, ggplot2, glue,
+knitr, lobstr, mockery, progress, rmarkdown, scales, Rcpp,
+testthat, tibble, utils, vctrs, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"crayon","crayon","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5.2",NA,NA,"grDevices, methods, utils",NA,"mockery, rstudioapi, testthat, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"credentials","credentials","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.2",NA,NA,"openssl (>= 1.3), sys (>= 2.1), curl, jsonlite, askpass",NA,"testthat, knitr, rmarkdown",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"crosstalk","crosstalk","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.0",NA,NA,"htmltools (>= 0.3.6), jsonlite, lazyeval, R6",NA,"shiny, ggplot2, testthat (>= 2.1.0), sass, bslib",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"crul","crul","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.0",NA,NA,"curl (>= 3.3), R6 (>= 2.2.0), urltools (>= 1.6.0), httpcode
+(>= 0.2.0), jsonlite, mime",NA,"testthat, roxygen2 (>= 7.1.1), fauxpas (>= 0.1.0), webmockr
+(>= 0.1.0), knitr, rmarkdown",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"curl","curl","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","5.0.0",NA,"R (>= 3.0.0)",NA,NA,"spelling, testthat (>= 1.0.0), knitr, jsonlite, rmarkdown,
+magrittr, httpuv (>= 1.4.4), webutils",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"data.table","data.table","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.14.8",NA,"R (>= 3.1.0)","methods",NA,"bit64 (>= 4.0.0), bit (>= 4.0.4), curl, R.utils, xts,
+nanotime, zoo (>= 1.8-1), yaml, knitr, rmarkdown",NA,"MPL-2.0 | file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"datasets","datasets","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,NA,NA,NA,NA,"Part of R 4.2.1",NA,NA,NA,NA,NA,"4.2.1"
+"DBI","DBI","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.3",NA,"methods, R (>= 3.0.0)",NA,NA,"blob, covr, DBItest, dbplyr, downlit, dplyr, glue, hms,
+knitr, magrittr, RMariaDB, rmarkdown, rprojroot, RSQLite (>=
+1.1-2), testthat, xml2",NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.1"
+"dbplyr","dbplyr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.3.0",NA,"R (>= 3.1)","assertthat (>= 0.2.0), blob (>= 1.2.0), cli (>= 3.4.1), DBI
+(>= 1.0.0), dplyr (>= 1.0.10), glue (>= 1.2.0), lifecycle (>=
+1.0.3), magrittr, methods, pillar (>= 1.5.0), purrr (>= 1.0.1),
+R6 (>= 2.2.2), rlang (>= 1.0.6), tibble (>= 1.4.2), tidyselect
+(>= 1.2.0), utils, vctrs (>= 0.5.0), withr",NA,"bit64, covr, knitr, Lahman, nycflights13, odbc, RMariaDB (>=
+1.0.2), rmarkdown, RPostgres (>= 1.1.3), RPostgreSQL, RSQLite
+(>= 2.1.0), testthat (>= 3.0.2), tidyr (>= 1.2.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"DelayedArray","DelayedArray","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.24.0",NA,"R (>= 4.0.0), methods, stats4, Matrix, BiocGenerics (>=
+0.43.4), MatrixGenerics (>= 1.1.3), S4Vectors (>= 0.27.2),
+IRanges (>= 2.17.3)","stats","S4Vectors","BiocParallel, HDF5Array (>= 1.17.12), genefilter,
+SummarizedExperiment, airway, lobstr, DelayedMatrixStats,
+knitr, rmarkdown, BiocStyle, RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"DelayedMatrixStats","DelayedMatrixStats","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.20.0",NA,"MatrixGenerics (>= 1.5.3), DelayedArray (>= 0.17.6)","methods, matrixStats (>= 0.60.0), sparseMatrixStats, Matrix
+(>= 1.5-0), S4Vectors (>= 0.17.5), IRanges (>= 2.25.10)",NA,"testthat, knitr, rmarkdown, covr, BiocStyle, microbenchmark,
+profmem, HDF5Array",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"deldir","deldir","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0-9",NA,"R (>= 3.5.0)","graphics, grDevices",NA,"polyclip",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"dendextend","dendextend","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.16.0",NA,"R (>= 3.0.0)","utils, stats, datasets, magrittr (>= 1.0.1), ggplot2, viridis",NA,"knitr, rmarkdown, testthat, seriation, colorspace, ape,
+microbenchmark, gplots, heatmaply, dynamicTreeCut, pvclust,
+corrplot, DendSer, MASS, cluster, fpc, circlize (>= 0.2.5),
+covr","ggdendro, dendroextras, Hmisc, data.table, rpart, WGCNA,
+moduleColor, distory, phangorn, zoo","GPL-2 | GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"desc","desc","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.2",NA,"R (>= 3.4)","cli, R6, rprojroot, utils",NA,"callr, covr, gh, spelling, testthat, whoami, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"DESeq2","DESeq2","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.38.3",NA,"S4Vectors (>= 0.23.18), IRanges, GenomicRanges,
+SummarizedExperiment (>= 1.1.6)","BiocGenerics (>= 0.7.5), Biobase, BiocParallel, matrixStats,
+methods, stats4, locfit, geneplotter, ggplot2, Rcpp (>= 0.11.0)","Rcpp, RcppArmadillo","testthat, knitr, rmarkdown, vsn, pheatmap, RColorBrewer,
+apeglm, ashr, tximport, tximeta, tximportData, readr, pbapply,
+airway, pasilla (>= 0.2.10), glmGamPoi, BiocManager",NA,"LGPL (>= 3)",NA,NA,NA,NA,"yes","4.2.1"
+"devtools","devtools","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.4.5",NA,"R (>= 3.0.2), usethis (>= 2.1.6)","cli (>= 3.3.0), desc (>= 1.4.1), ellipsis (>= 0.3.2), fs (>=
+1.5.2), lifecycle (>= 1.0.1), memoise (>= 2.0.1), miniUI (>=
+0.1.1.1), pkgbuild (>= 1.3.1), pkgdown (>= 2.0.6), pkgload (>=
+1.3.0), profvis (>= 0.3.7), rcmdcheck (>= 1.4.0), remotes (>=
+2.4.2), rlang (>= 1.0.4), roxygen2 (>= 7.2.1), rversions (>=
+2.1.1), sessioninfo (>= 1.2.2), stats, testthat (>= 3.1.5),
+tools, urlchecker (>= 1.0.1), utils, withr (>= 2.5.0)",NA,"BiocManager (>= 1.30.18), callr (>= 3.7.1), covr (>= 3.5.1),
+curl (>= 4.3.2), digest (>= 0.6.29), DT (>= 0.23), foghorn (>=
+1.4.2), gh (>= 1.3.0), gmailr (>= 1.0.1), httr (>= 1.4.3),
+knitr (>= 1.39), lintr (>= 3.0.0), MASS, mockery (>= 0.4.3),
+pingr (>= 2.0.1), rhub (>= 1.1.1), rmarkdown (>= 2.14),
+rstudioapi (>= 0.13), spelling (>= 2.2)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"dichromat","dichromat","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0-0.1",NA,"R (>= 2.10), stats",NA,NA,NA,NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"diffobj","diffobj","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.5",NA,"R (>= 3.1.0)","crayon (>= 1.3.2), tools, methods, utils, stats",NA,"knitr, rmarkdown",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"digest","digest","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.6.31",NA,"R (>= 3.3.0)","utils",NA,"tinytest, simplermarkdown",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"downlit","downlit","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.2",NA,"R (>= 3.4.0)","brio, desc, digest, evaluate, fansi, memoise, rlang, vctrs,
+withr, yaml",NA,"covr, htmltools, jsonlite, MASS, MassSpecWavelet, pkgload,
+rmarkdown, testthat (>= 3.0.0), xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"dplyr","dplyr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.0",NA,"R (>= 3.4.0)","cli (>= 3.4.0), generics, glue (>= 1.3.2), lifecycle (>=
+1.0.3), magrittr (>= 1.5), methods, pillar (>= 1.5.1), R6,
+rlang (>= 1.0.6), tibble (>= 2.1.3), tidyselect (>= 1.2.0),
+utils, vctrs (>= 0.5.2)",NA,"bench, broom, callr, covr, DBI, dbplyr (>= 2.2.1), ggplot2,
+knitr, Lahman, lobstr, microbenchmark, nycflights13, purrr,
+rmarkdown, RMySQL, RPostgreSQL, RSQLite, stringi (>= 1.7.6),
+testthat (>= 3.1.5), tidyr (>= 1.3.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"DT","DT","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.27",NA,NA,"htmltools (>= 0.3.6), htmlwidgets (>= 1.3), jsonlite (>=
+0.9.16), magrittr, crosstalk, jquerylib, promises",NA,"knitr (>= 1.8), rmarkdown, shiny (>= 1.6), bslib, future,
+testit, tibble",NA,"GPL-3 | file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"dtplyr","dtplyr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.1",NA,"R (>= 3.3)","cli (>= 3.4.0), data.table (>= 1.13.0), dplyr (>= 1.1.0),
+glue, lifecycle, rlang (>= 1.0.4), tibble, tidyselect (>=
+1.2.0), vctrs (>= 0.4.1)",NA,"bench, covr, knitr, rmarkdown, testthat (>= 3.1.2), tidyr (>=
+1.1.0), waldo (>= 0.3.1)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"e1071","e1071","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.7-9",NA,NA,"graphics, grDevices, class, stats, methods, utils, proxy",NA,"cluster, mlbench, nnet, randomForest, rpart, SparseM, xtable,
+Matrix, MASS, slam",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.0"
+"edgeR","edgeR","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.40.2",NA,"R (>= 3.6.0), limma (>= 3.41.5)","methods, graphics, stats, utils, locfit, Rcpp","Rcpp","jsonlite, readr, rhdf5, splines, Biobase, AnnotationDbi,
+SummarizedExperiment, org.Hs.eg.db",NA,"GPL (>=2)",NA,NA,NA,NA,"yes","4.2.1"
+"egg","egg","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.5",NA,"gridExtra (>= 2.3), ggplot2","gtable, grid, grDevices, utils",NA,"knitr, png",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"ellipsis","ellipsis","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.2",NA,"R (>= 3.2)","rlang (>= 0.3.0)",NA,"covr, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"EnsDb.Hsapiens.v79","EnsDb.Hsapiens.v79","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.99.0",NA,"ensembldb",NA,NA,NA,NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"ensembldb","ensembldb","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.22.0",NA,"R (>= 3.5.0), BiocGenerics (>= 0.15.10), GenomicRanges (>=
+1.31.18), GenomicFeatures (>= 1.49.6), AnnotationFilter (>=
+1.5.2)","methods, RSQLite (>= 1.1), DBI, Biobase, GenomeInfoDb,
+AnnotationDbi (>= 1.31.19), rtracklayer, S4Vectors (>=
+0.23.10), Rsamtools, IRanges (>= 2.13.24), ProtGenerics,
+Biostrings (>= 2.47.9), curl",NA,"BiocStyle, knitr, EnsDb.Hsapiens.v86 (>= 0.99.8), testthat,
+BSgenome.Hsapiens.NCBI.GRCh38, ggbio (>= 1.24.0), Gviz (>=
+1.20.0), magrittr, rmarkdown, AnnotationHub","RMariaDB, shiny","LGPL",NA,NA,NA,NA,"no","4.2.1"
+"ensemblVEP","ensemblVEP","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.40.0",NA,"methods, BiocGenerics, GenomicRanges, VariantAnnotation","S4Vectors (>= 0.9.25), Biostrings, SummarizedExperiment,
+GenomeInfoDb, stats",NA,"RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"eulerr","eulerr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","7.0.0",NA,"R (>= 3.3.0)","GenSA, graphics, grDevices, grid, polyclip, polylabelr, Rcpp,
+stats, utils","Rcpp (>= 0.12.12), RcppArmadillo (>= 0.7.600.1.0)","covr, knitr, lattice, pBrackets, RConics, rmarkdown,
+testthat, spelling",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"evaluate","evaluate","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.20",NA,"R (>= 3.0.2)","methods",NA,"covr, ggplot2, lattice, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"extraDistr","extraDistr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.9.1",NA,"R (>= 3.1.0)","Rcpp","Rcpp","testthat, LaplacesDemon, VGAM, evd, hoa, skellam, triangle,
+actuar",NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.1"
+"fansi","fansi","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.4",NA,"R (>= 3.1.0)","grDevices, utils",NA,"unitizer, knitr, rmarkdown",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"farver","farver","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.1",NA,NA,NA,NA,"covr, testthat (>= 3.0.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"fastmap","fastmap","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.1",NA,NA,NA,NA,"testthat (>= 2.1.1)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"filelock","filelock","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.2",NA,NA,NA,NA,"callr (>= 2.0.0), covr, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"fontawesome","fontawesome","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5.0",NA,"R (>= 3.3.0)","rlang (>= 1.0.6), htmltools (>= 0.5.1.1)",NA,"covr, dplyr (>= 1.0.8), knitr (>= 1.31), testthat (>= 3.0.0),
+rsvg",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"forcats","forcats","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.0",NA,"R (>= 3.4)","cli (>= 3.4.0), glue, lifecycle, magrittr, rlang (>= 1.0.0),
+tibble",NA,"covr, dplyr, ggplot2, knitr, readr, rmarkdown, testthat (>=
+3.0.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"foreach","foreach","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5.2",NA,"R (>= 2.5.0)","codetools, utils, iterators",NA,"randomForest, doMC, doParallel, testthat, knitr, rmarkdown",NA,"Apache License (== 2.0)",NA,NA,NA,NA,"no","4.2.0"
+"foreign","foreign","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.8-84","recommended","R (>= 4.0.0)","methods, utils, stats",NA,NA,NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"formatR","formatR","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.14",NA,"R (>= 3.2.3)",NA,NA,"rstudioapi, shiny, testit, rmarkdown, knitr",NA,"GPL",NA,NA,NA,NA,"no","4.2.1"
+"Formula","Formula","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2-5",NA,"R (>= 2.0.0), stats",NA,NA,NA,NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"FRASER","FRASER","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.99.3",NA,"BiocParallel, data.table, Rsamtools, SummarizedExperiment","AnnotationDbi, BBmisc, Biobase, BiocGenerics, biomaRt,
+BSgenome, cowplot, DelayedArray (>= 0.5.11),
+DelayedMatrixStats, extraDistr, generics, GenomeInfoDb,
+GenomicAlignments, GenomicFeatures, GenomicRanges, IRanges,
+grDevices, ggplot2, ggrepel, HDF5Array, matrixStats, methods,
+OUTRIDER, pcaMethods, pheatmap, plotly, PRROC, RColorBrewer,
+rhdf5, Rsubread, R.utils, S4Vectors, stats, tibble, tools,
+utils, VGAM","RcppArmadillo, Rcpp","BiocStyle, knitr, rmarkdown, testthat, covr,
+TxDb.Hsapiens.UCSC.hg19.knownGene, org.Hs.eg.db, rtracklayer,
+SGSeq, ggbio, biovizBase",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"fs","fs","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.6.1",NA,"R (>= 3.4)","methods",NA,"covr, crayon, knitr, pillar (>= 1.0.0), rmarkdown, spelling,
+testthat (>= 3.0.0), tibble (>= 1.1.0), vctrs (>= 0.3.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"futile.logger","futile.logger","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.3",NA,"R (>= 3.0.0)","utils, lambda.r (>= 1.1.0), futile.options",NA,"testthat, jsonlite",NA,"LGPL-3",NA,NA,NA,NA,"no","4.2.1"
+"futile.options","futile.options","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.1",NA,"R (>= 2.8.0)",NA,NA,NA,NA,"LGPL-3",NA,NA,NA,NA,"no","4.2.1"
+"future","future","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.26.1",NA,NA,"digest, globals (>= 0.15.0), listenv (>= 0.8.0), parallel,
+parallelly (>= 1.30.0), tools, utils",NA,"methods, RhpcBLASctl, R.rsp, markdown",NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.0"
+"future.apply","future.apply","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.9.0",NA,"R (>= 3.2.0), future (>= 1.22.1)","globals (>= 0.14.0), parallel, utils",NA,"datasets, stats, tools, listenv (>= 0.8.0), R.rsp, markdown",NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.0"
+"gargle","gargle","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.0",NA,"R (>= 3.5)","cli (>= 3.0.0), fs (>= 1.3.1), glue (>= 1.3.0), httr (>=
+1.4.0), jsonlite, lifecycle, openssl, rappdirs, rlang (>=
+1.0.0), rstudioapi, stats, utils, withr",NA,"aws.ec2metadata, aws.signature, covr, httpuv, knitr, mockr,
+rmarkdown, sodium, spelling, testthat (>= 3.1.2)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"gclus","gclus","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.2",NA,"R (>= 2.10), cluster",NA,NA,"knitr, rmarkdown",NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.1"
+"genefilter","genefilter","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.80.3",NA,NA,"BiocGenerics, AnnotationDbi, annotate, Biobase, graphics,
+methods, stats, survival, grDevices",NA,"class, hgu95av2.db, tkWidgets, ALL, ROC, RColorBrewer,
+BiocStyle, knitr",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"geneplotter","geneplotter","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.76.0",NA,"R (>= 2.10), methods, Biobase, BiocGenerics, lattice, annotate","AnnotationDbi, graphics, grDevices, grid, RColorBrewer, stats,
+utils",NA,"Rgraphviz, fibroEset, hgu95av2.db, hu6800.db, hgu133a.db",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"generics","generics","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1.3",NA,"R (>= 3.2)","methods",NA,"covr, pkgload, testthat (>= 3.0.0), tibble, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"GenomeInfoDb","GenomeInfoDb","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.34.9",NA,"R (>= 4.0.0), methods, BiocGenerics (>= 0.37.0), S4Vectors (>=
+0.25.12), IRanges (>= 2.13.12)","stats, stats4, utils, RCurl, GenomeInfoDbData",NA,"GenomicRanges, Rsamtools, GenomicAlignments, GenomicFeatures,
+TxDb.Dmelanogaster.UCSC.dm3.ensGene, BSgenome,
+BSgenome.Scerevisiae.UCSC.sacCer2, BSgenome.Celegans.UCSC.ce2,
+BSgenome.Hsapiens.NCBI.GRCh38, RUnit, BiocStyle, knitr",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"GenomeInfoDbData","GenomeInfoDbData","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.9",NA,"R (>= 3.5.0)",NA,NA,NA,NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"GenomicAlignments","GenomicAlignments","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.34.0",NA,"R (>= 4.0.0), methods, BiocGenerics (>= 0.37.0), S4Vectors (>=
+0.27.12), IRanges (>= 2.23.9), GenomeInfoDb (>= 1.13.1),
+GenomicRanges (>= 1.41.5), SummarizedExperiment (>= 1.9.13),
+Biostrings (>= 2.55.7), Rsamtools (>= 1.31.2)","methods, utils, stats, BiocGenerics, S4Vectors, IRanges,
+GenomicRanges, Biostrings, Rsamtools, BiocParallel","S4Vectors, IRanges","ShortRead, rtracklayer, BSgenome, GenomicFeatures,
+RNAseqData.HNRNPC.bam.chr14, pasillaBamSubset,
+TxDb.Hsapiens.UCSC.hg19.knownGene,
+TxDb.Dmelanogaster.UCSC.dm3.ensGene,
+BSgenome.Dmelanogaster.UCSC.dm3, BSgenome.Hsapiens.UCSC.hg19,
+DESeq2, edgeR, RUnit, BiocStyle",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"GenomicFeatures","GenomicFeatures","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.50.4",NA,"R (>= 3.5.0), BiocGenerics (>= 0.1.0), S4Vectors (>= 0.17.29),
+IRanges (>= 2.13.23), GenomeInfoDb (>= 1.34.7), GenomicRanges
+(>= 1.31.17), AnnotationDbi (>= 1.41.4)","methods, utils, stats, tools, DBI, RSQLite (>= 2.0), RCurl,
+XVector (>= 0.19.7), Biostrings (>= 2.47.6), BiocIO,
+rtracklayer (>= 1.51.5), biomaRt (>= 2.17.1), Biobase (>=
+2.15.1)",NA,"RMariaDB, org.Mm.eg.db, org.Hs.eg.db, BSgenome,
+BSgenome.Hsapiens.UCSC.hg19 (>= 1.3.17),
+BSgenome.Celegans.UCSC.ce11, BSgenome.Dmelanogaster.UCSC.dm3
+(>= 1.3.17), mirbase.db, FDb.UCSC.tRNAs,
+TxDb.Hsapiens.UCSC.hg19.knownGene,
+TxDb.Celegans.UCSC.ce11.ensGene,
+TxDb.Dmelanogaster.UCSC.dm3.ensGene (>= 2.7.1),
+TxDb.Mmusculus.UCSC.mm10.knownGene (>= 3.4.7),
+TxDb.Hsapiens.UCSC.hg19.lincRNAsTranscripts,
+TxDb.Hsapiens.UCSC.hg38.knownGene (>= 3.4.6),
+SNPlocs.Hsapiens.dbSNP144.GRCh38, Rsamtools, pasillaBamSubset
+(>= 0.0.5), GenomicAlignments (>= 1.15.7), ensembldb,
+AnnotationFilter, RUnit, BiocStyle, knitr, markdown",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"GenomicRanges","GenomicRanges","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.50.2",NA,"R (>= 4.0.0), methods, stats4, BiocGenerics (>= 0.37.0),
+S4Vectors (>= 0.27.12), IRanges (>= 2.31.2), GenomeInfoDb (>=
+1.15.2)","utils, stats, XVector (>= 0.29.2)","S4Vectors, IRanges","Matrix, Biobase, AnnotationDbi, annotate, Biostrings (>=
+2.25.3), SummarizedExperiment (>= 0.1.5), Rsamtools (>=
+1.13.53), GenomicAlignments, rtracklayer, BSgenome,
+GenomicFeatures, Gviz, VariantAnnotation, AnnotationHub,
+DESeq2, DEXSeq, edgeR, KEGGgraph, RNAseqData.HNRNPC.bam.chr14,
+pasillaBamSubset, KEGGREST, hgu95av2.db, hgu95av2probe,
+BSgenome.Scerevisiae.UCSC.sacCer2, BSgenome.Hsapiens.UCSC.hg19,
+BSgenome.Mmusculus.UCSC.mm10,
+TxDb.Athaliana.BioMart.plantsmart22,
+TxDb.Dmelanogaster.UCSC.dm3.ensGene,
+TxDb.Hsapiens.UCSC.hg19.knownGene,
+TxDb.Mmusculus.UCSC.mm10.knownGene, RUnit, digest, knitr,
+rmarkdown, BiocStyle",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"GenomicScores","GenomicScores","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.10.0",NA,"R (>= 3.5), S4Vectors (>= 0.7.21), GenomicRanges, methods,
+BiocGenerics (>= 0.13.8)","stats, utils, XML, httr, Biobase, BiocManager, BiocFileCache,
+IRanges (>= 2.3.23), Biostrings, GenomeInfoDb, AnnotationHub,
+rhdf5, DelayedArray, HDF5Array",NA,"RUnit, BiocStyle, knitr, rmarkdown,
+BSgenome.Hsapiens.UCSC.hg19, phastCons100way.UCSC.hg19,
+MafDb.1Kgenomes.phase1.hs37d5,
+SNPlocs.Hsapiens.dbSNP144.GRCh37, VariantAnnotation,
+TxDb.Hsapiens.UCSC.hg19.knownGene, gwascat, RColorBrewer,
+shiny, shinyjs, shinycustomloader, data.table, DT, magrittr,
+shinydashboard",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"GenSA","GenSA","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.8",NA,"R (>= 2.12.0)",NA,NA,NA,NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.1"
+"gert","gert","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5.0",NA,NA,"askpass, credentials (>= 1.2.1), openssl (>= 1.4.1),
+rstudioapi (>= 0.11), sys, zip (>= 2.1.0)",NA,"spelling, knitr, rmarkdown, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"GGally","GGally","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.2",NA,"R (>= 3.1), ggplot2 (>= 3.3.4)","dplyr (>= 1.0.0), forcats, grDevices, grid, gtable (>= 0.2.0),
+lifecycle, plyr (>= 1.8.3), progress, RColorBrewer, reshape (>=
+0.8.5), rlang, scales (>= 1.1.0), tidyr, utils",NA,"broom (>= 0.7.0), broom.helpers (>= 1.1.0), chemometrics,
+geosphere (>= 1.5-1), ggforce, Hmisc, igraph (>= 1.0.1),
+intergraph (>= 2.0-2), labelled, maps (>= 3.1.0), mapproj,
+nnet, network (>= 1.17.1), scagnostics, sna (>= 2.3-2),
+survival, rmarkdown, roxygen2, testthat, crosstalk, knitr,
+spelling, emmeans",NA,"GPL (>= 2.0)",NA,NA,NA,NA,"no","4.2.1"
+"ggbio","ggbio","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.46.0",NA,"methods, BiocGenerics, ggplot2 (>= 1.0.0)","grid, grDevices, graphics, stats, utils, gridExtra, scales,
+reshape2, gtable, Hmisc, biovizBase (>= 1.29.2), Biobase,
+S4Vectors (>= 0.13.13), IRanges (>= 2.11.16), GenomeInfoDb (>=
+1.1.3), GenomicRanges (>= 1.29.14), SummarizedExperiment,
+Biostrings, Rsamtools (>= 1.17.28), GenomicAlignments (>=
+1.1.16), BSgenome, VariantAnnotation (>= 1.11.4), rtracklayer
+(>= 1.25.16), GenomicFeatures (>= 1.29.11), OrganismDbi,
+GGally, ensembldb (>= 1.99.13), AnnotationDbi,
+AnnotationFilter, rlang",NA,"vsn, BSgenome.Hsapiens.UCSC.hg19, Homo.sapiens,
+TxDb.Hsapiens.UCSC.hg19.knownGene,
+TxDb.Mmusculus.UCSC.mm9.knownGene, knitr, BiocStyle, testthat,
+EnsDb.Hsapiens.v75, tinytex",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"ggplot2","ggplot2","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.4.2",NA,"R (>= 3.3)","cli, glue, grDevices, grid, gtable (>= 0.1.1), isoband,
+lifecycle (> 1.0.1), MASS, mgcv, rlang (>= 1.1.0), scales (>=
+1.2.0), stats, tibble, vctrs (>= 0.5.0), withr (>= 2.5.0)",NA,"covr, dplyr, ggplot2movies, hexbin, Hmisc, knitr, lattice,
+mapproj, maps, maptools, multcomp, munsell, nlme, profvis,
+quantreg, ragg, RColorBrewer, rgeos, rmarkdown, rpart, sf (>=
+0.7-3), svglite (>= 1.2.0.9001), testthat (>= 3.1.2), vdiffr
+(>= 1.0.0), xml2","sp","MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"ggrepel","ggrepel","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.9.3",NA,"R (>= 3.0.0), ggplot2 (>= 2.2.0)","grid, Rcpp, rlang (>= 0.3.0), scales (>= 0.5.0), withr (>=
+2.5.0)","Rcpp","knitr, rmarkdown, testthat, svglite, vdiffr, gridExtra,
+devtools, prettydoc, ggbeeswarm, dplyr, magrittr, readr,
+stringr",NA,"GPL-3 | file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"gh","gh","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.1",NA,"R (>= 3.4)","cli (>= 3.0.1), gitcreds, httr (>= 1.2), ini, jsonlite",NA,"covr, knitr, mockery, rmarkdown, rprojroot, spelling,
+testthat (>= 3.0.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"gistr","gistr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.9.0",NA,NA,"jsonlite, crul, httr, magrittr, assertthat, knitr, rmarkdown,
+dplyr",NA,"git2r, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"gitcreds","gitcreds","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1.2",NA,"R (>= 3.4)",NA,NA,"codetools, covr, knitr, mockery, oskeyring, rmarkdown,
+testthat (>= 3.0.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"Glimma","Glimma","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.8.0",NA,"R (>= 4.0.0)","htmlwidgets, edgeR, DESeq2, limma, SummarizedExperiment,
+stats, jsonlite, methods, S4Vectors",NA,"testthat, knitr, rmarkdown, BiocStyle, IRanges,
+GenomicRanges, pryr, AnnotationHub, scRNAseq, scater, scran",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"glmnet","glmnet","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.1-4",NA,"R (>= 3.6.0), Matrix (>= 1.0-6)","methods, utils, foreach, shape, survival, Rcpp","RcppEigen, Rcpp","knitr, lars, testthat, xfun, rmarkdown",NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.0"
+"globals","globals","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.15.0",NA,"R (>= 3.1.2)","codetools",NA,NA,NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.0"
+"glue","glue","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.6.2",NA,"R (>= 3.4)","methods",NA,"covr, crayon, DBI, dplyr, forcats, ggplot2, knitr, magrittr,
+microbenchmark, R.utils, rmarkdown, rprintf, RSQLite, stringr,
+testthat (>= 3.0.0), vctrs (>= 0.3.0), waldo (>= 0.3.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"googledrive","googledrive","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.0",NA,"R (>= 3.5)","cli (>= 3.0.0), gargle (>= 1.3.0), glue (>= 1.4.2), httr,
+jsonlite, lifecycle, magrittr, pillar, purrr (>= 1.0.1), rlang
+(>= 1.0.2), tibble (>= 2.0.0), utils, uuid, vctrs (>= 0.3.0),
+withr",NA,"covr, curl, downlit, dplyr (>= 1.0.0), knitr, mockr,
+rmarkdown, roxygen2, sodium, spelling, testthat (>= 3.1.3)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"googlesheets4","googlesheets4","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.0",NA,"R (>= 3.5)","cellranger, cli (>= 3.0.0), curl, gargle (>= 1.3.0), glue (>=
+1.3.0), googledrive (>= 2.1.0), httr, ids, lifecycle, magrittr,
+methods, purrr, rematch2, rlang (>= 1.0.2), tibble (>= 2.1.1),
+utils, vctrs (>= 0.2.3), withr",NA,"covr, readr, rmarkdown, sodium, spelling, testthat (>= 3.1.7)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"gower","gower","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.1",NA,NA,NA,NA,"tinytest (>= 0.9.3),",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"graph","graph","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.76.0",NA,"R (>= 2.10), methods, BiocGenerics (>= 0.13.11)","stats, stats4, utils",NA,"SparseM (>= 0.36), XML, RBGL, RUnit, cluster, BiocStyle,
+knitr","Rgraphviz","Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"graphics","graphics","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"grDevices",NA,NA,NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"grDevices","grDevices","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,NA,NA,"KernSmooth",NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"grid","grid","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"grDevices, utils",NA,NA,NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"gridExtra","gridExtra","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.3",NA,NA,"gtable, grid, grDevices, graphics, utils",NA,"ggplot2, egg, lattice, knitr, testthat",NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.1"
+"gtable","gtable","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.1",NA,"R (>= 3.0)","grid",NA,"covr, testthat, knitr, rmarkdown, ggplot2, profvis",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"Gviz","Gviz","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.42.1",NA,"R (>= 4.2), methods, S4Vectors (>= 0.9.25), IRanges (>=
+1.99.18), GenomicRanges (>= 1.17.20), grid","XVector (>= 0.5.7), rtracklayer (>= 1.25.13), lattice,
+RColorBrewer, biomaRt (>= 2.11.0), AnnotationDbi (>= 1.27.5),
+Biobase (>= 2.15.3), GenomicFeatures (>= 1.17.22), ensembldb
+(>= 2.11.3), BSgenome (>= 1.33.1), Biostrings (>= 2.33.11),
+biovizBase (>= 1.13.8), Rsamtools (>= 1.17.28), latticeExtra
+(>= 0.6-26), matrixStats (>= 0.8.14), GenomicAlignments (>=
+1.1.16), GenomeInfoDb (>= 1.1.3), BiocGenerics (>= 0.11.3),
+digest(>= 0.6.8), graphics, grDevices, stats, utils",NA,"BSgenome.Hsapiens.UCSC.hg19, xml2, BiocStyle, knitr,
+rmarkdown, testthat",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"gwascat","gwascat","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.30.0",NA,"R (>= 3.5.0), methods","S4Vectors (>= 0.9.25), IRanges, GenomeInfoDb, GenomicRanges
+(>= 1.29.6), GenomicFeatures, readr, Biostrings, AnnotationDbi,
+BiocFileCache, snpStats, VariantAnnotation, AnnotationHub",NA,"DO.db, DT, knitr, RBGL, testthat, rmarkdown, dplyr, Gviz,
+Rsamtools, rtracklayer, graph, ggbio, DelayedArray,
+TxDb.Hsapiens.UCSC.hg19.knownGene, org.Hs.eg.db, BiocStyle","SNPlocs.Hsapiens.dbSNP144.GRCh37","Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"hardhat","hardhat","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.0",NA,"R (>= 2.10)","glue, rlang (>= 0.4.2), tibble, vctrs (>= 0.3.0)",NA,"covr, crayon, devtools, knitr, Matrix, modeldata (>= 0.0.2),
+recipes (>= 0.1.8), rmarkdown (>= 2.3), roxygen2, testthat (>=
+2.1.0), usethis",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"haven","haven","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.5.2",NA,"R (>= 3.4)","cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods,
+readr (>= 0.1.0), rlang (>= 0.4.0), tibble, tidyselect, vctrs
+(>= 0.3.0)","cpp11","covr, crayon, fs, knitr, pillar (>= 1.4.0), rmarkdown,
+testthat (>= 3.0.0), utf8",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"HDF5Array","HDF5Array","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.26.0",NA,"R (>= 3.4), methods, DelayedArray (>= 0.15.16), rhdf5 (>=
+2.31.6)","utils, stats, tools, Matrix, rhdf5filters, BiocGenerics (>=
+0.31.5), S4Vectors, IRanges","S4Vectors (>= 0.27.13), Rhdf5lib","BiocParallel, GenomicRanges, SummarizedExperiment (>=
+1.15.1), h5vcData, ExperimentHub, TENxBrainData, zellkonverter,
+GenomicFeatures, RUnit, SingleCellExperiment",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"heatmaply","heatmaply","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.2",NA,"R (>= 3.0.0), plotly (>= 4.7.1), viridis","ggplot2 (>= 2.2.0), dendextend (>= 1.12.0), magrittr (>=
+1.0.1), reshape2, scales, seriation, utils, stats, grDevices,
+methods, colorspace, RColorBrewer, htmlwidgets, webshot,
+assertthat, egg",NA,"knitr, covr, gplots, tidyselect, rmarkdown, testthat",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"hexbin","hexbin","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.28.2",NA,"R (>= 2.0.1), methods","lattice, grid, graphics, grDevices, stats, utils",NA,"marray, affy, Biobase, limma, knitr",NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.0"
+"highr","highr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.9",NA,"R (>= 3.2.3)","xfun (>= 0.18)",NA,"knitr, markdown, testit",NA,"GPL",NA,NA,NA,NA,"no","4.2.0"
+"Hmisc","Hmisc","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","5.0-1",NA,NA,"methods, ggplot2, cluster, rpart, nnet, foreign, gtable, grid,
+gridExtra, data.table, htmlTable (>= 1.11.0), viridis,
+htmltools, base64enc, colorspace, rmarkdown, knitr, Formula",NA,"survival, qreport, acepack, chron, rms, mice, rstudioapi,
+tables, plotly (>= 4.5.6), rlang, plyr, VGAM, leaps, pcaPP,
+digest, parallel, polspline, abind, kableExtra, rio, lattice,
+latticeExtra",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"hms","hms","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.2",NA,NA,"ellipsis (>= 0.3.2), lifecycle, methods, pkgconfig, rlang,
+vctrs (>= 0.3.8)",NA,"crayon, lubridate, pillar (>= 1.1.0), testthat (>= 3.0.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"htmlTable","htmlTable","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.4.1",NA,NA,"stringr, knitr (>= 1.6), magrittr (>= 1.5), methods,
+checkmate, htmlwidgets, htmltools, rstudioapi (>= 0.6)",NA,"testthat, XML, xml2, Hmisc, reshape, rmarkdown, chron,
+lubridate, tibble, purrr, tidyselect, glue, rlang, tidyr (>=
+0.7.2), dplyr (>= 0.7.4)",NA,"GPL (>= 3)",NA,NA,NA,NA,"no","4.2.1"
+"htmltools","htmltools","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5.4",NA,"R (>= 2.14.1)","utils, digest, grDevices, base64enc, rlang (>= 0.4.10),
+fastmap (>= 1.1.0), ellipsis",NA,"markdown, testthat, withr, Cairo, ragg, shiny","knitr","GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"htmlwidgets","htmlwidgets","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5.4",NA,NA,"grDevices, htmltools (>= 0.3), jsonlite (>= 0.9.16), yaml",NA,"knitr (>= 1.8), rmarkdown, testthat","shiny (>= 1.1)","MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"httpcode","httpcode","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.0",NA,NA,NA,NA,"testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"httpuv","httpuv","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.6.5",NA,"R (>= 2.15.1)","Rcpp (>= 1.0.7), utils, R6, promises, later (>= 0.8.0)","Rcpp, later","testthat, callr, curl, websocket",NA,"GPL (>= 2) | file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"httr","httr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.5",NA,"R (>= 3.5)","curl (>= 3.0.0), jsonlite, mime, openssl (>= 0.8), R6",NA,"covr, httpuv, jpeg, knitr, png, readr, rmarkdown, testthat
+(>= 0.8.0), xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"httr2","httr2","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.2",NA,"R (>= 3.4)","cli (>= 3.0.0), curl, glue, magrittr, openssl, R6, rappdirs,
+rlang (>= 1.0.0), withr",NA,"askpass, bench, clipr, covr, docopt, httpuv, jose, jsonlite,
+knitr, purrr, rmarkdown, testthat (>= 3.0.0), tibble, webfakes,
+xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"ids","ids","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.1",NA,NA,"openssl, uuid",NA,"knitr, rcorpora, rmarkdown, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"igraph","igraph","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.2",NA,"R (>= 3.0.2), methods","graphics, grDevices, magrittr, Matrix, pkgconfig (>= 2.0.0),
+rlang, stats, utils","cpp11 (>= 0.2.0)","ape (>= 5.7-0.1), decor, digest, graph, igraphdata, rgl,
+scales, stats4, tcltk, testthat, withr, vdiffr, knitr,
+rmarkdown",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"ini","ini","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.1",NA,NA,NA,NA,"testthat",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"interactiveDisplayBase","interactiveDisplayBase","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.36.0",NA,"R (>= 2.10), methods, BiocGenerics","shiny, DT",NA,"knitr, markdown","rstudioapi","Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"interp","interp","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1-4",NA,"R (>= 3.5.0)","Rcpp (>= 0.12.9), deldir","Rcpp, RcppEigen","sp, Deriv, Ryacas, ggplot2, gridExtra, lattice, stringi,
+stringr, scatterplot3d, MASS","RcppEigen","GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"ipred","ipred","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.9-12",NA,"R (>= 2.10)","rpart (>= 3.1-8), MASS, survival, nnet, class, prodlim",NA,"mvtnorm, mlbench, TH.data, randomForest, party",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"IRanges","IRanges","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.32.0",NA,"R (>= 4.0.0), methods, utils, stats, BiocGenerics (>= 0.39.2),
+S4Vectors (>= 0.33.3)","stats4","S4Vectors","XVector, GenomicRanges, Rsamtools, GenomicAlignments,
+GenomicFeatures, BSgenome.Celegans.UCSC.ce2, pasillaBamSubset,
+RUnit, BiocStyle",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"IRdisplay","IRdisplay","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1",NA,"R (>= 3.0.1)","methods,
+repr",NA,"testthat,
+withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,NA,"4.2.1"
+"IRkernel","IRkernel","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.2",NA,"R (>= 3.2.0)","repr (>= 0.4.99), methods, evaluate (>= 0.10), IRdisplay (>=
+0.3.0.9999), pbdZMQ (>= 0.2-1), crayon, jsonlite (>= 0.9.6),
+uuid, digest",NA,"testthat, roxygen2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"isoband","isoband","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.7",NA,NA,"grid, utils",NA,"covr, ggplot2, knitr, magick, microbenchmark, rmarkdown, sf,
+testthat, xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"iterators","iterators","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.14",NA,"R (>= 2.5.0), utils",NA,NA,"RUnit, foreach",NA,"Apache License (== 2.0)",NA,NA,NA,NA,"no","4.2.0"
+"jpeg","jpeg","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1-10",NA,"R (>= 2.9.0)",NA,NA,NA,NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"jquerylib","jquerylib","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1.4",NA,NA,"htmltools",NA,"testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"jsonlite","jsonlite","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8.4",NA,"methods",NA,NA,"httr, vctrs, testthat, knitr, rmarkdown, R.rsp, sf",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"kableExtra","kableExtra","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.4",NA,"R (>= 3.1.0)","knitr (>= 1.16), magrittr, stringr (>= 1.0), xml2 (>= 1.1.1),
+rvest, rmarkdown (>= 1.6.0), scales, viridisLite, stats,
+grDevices, htmltools, rstudioapi, glue, tools, webshot, digest,
+graphics, svglite",NA,"testthat, magick, formattable, sparkline",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"KEGGREST","KEGGREST","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.38.0",NA,"R (>= 3.5.0)","methods, httr, png, Biostrings",NA,"RUnit, BiocGenerics, knitr, markdown",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"KernSmooth","KernSmooth","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.23-20","recommended","R (>= 2.5.0), stats",NA,NA,"MASS, carData",NA,"Unlimited",NA,NA,NA,NA,"yes","4.2.0"
+"knitr","knitr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.39",NA,"R (>= 3.3.0)","evaluate (>= 0.15), highr, methods, stringr (>= 0.6), yaml (>=
+2.1.19), xfun (>= 0.29), tools",NA,"markdown, formatR, testit, digest, rgl (>= 0.95.1201),
+codetools, rmarkdown, htmlwidgets (>= 0.7), webshot, tikzDevice
+(>= 0.10), tinytex, reticulate (>= 1.4), JuliaCall (>= 0.11.1),
+magick, png, jpeg, gifski, xml2 (>= 1.2.0), httr, DBI (>=
+0.4-1), showtext, tibble, sass, bslib, ragg, styler (>= 1.2.0),
+targets (>= 0.6.0)",NA,"GPL",NA,NA,NA,NA,"no","4.2.0"
+"labeling","labeling","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.2",NA,NA,"stats, graphics",NA,NA,NA,"MIT + file LICENSE | Unlimited",NA,NA,NA,NA,"no","4.2.0"
+"lambda.r","lambda.r","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.4",NA,"R (>= 3.0.0)","formatR",NA,"testit",NA,"LGPL-3",NA,NA,NA,NA,"no","4.2.1"
+"later","later","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.0",NA,NA,"Rcpp (>= 0.12.9), rlang","Rcpp","knitr, rmarkdown, testthat (>= 2.1.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"lattice","lattice","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.20-45",NA,"R (>= 3.0.0)","grid, grDevices, graphics, stats, utils",NA,"KernSmooth, MASS, latticeExtra","chron","GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"latticeExtra","latticeExtra","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.6-30",NA,"R (>= 3.6.0), lattice","grid, stats, utils, grDevices, png, jpeg, RColorBrewer,
+interp, MASS",NA,"maps, mapproj, deldir, quantreg, zoo, mgcv",NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.1"
+"lava","lava","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.6.10",NA,"R (>= 3.0)","future.apply, progressr, grDevices, graphics, methods,
+numDeriv, stats, survival, SQUAREM, utils",NA,"KernSmooth, Matrix, Rgraphviz, data.table, ellipse, fields,
+geepack, gof (>= 0.9), graph, knitr, bookdown, rmarkdown,
+igraph (>= 0.6), lava.tobit (>= 0.4.7), lavaSearch2, lme4,
+magrittr, mets (>= 1.1), nlme, optimx, polycor, quantreg, rgl,
+R.rsp (>= 0.40), testthat (>= 0.11), visNetwork, zoo",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.0"
+"lazyeval","lazyeval","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.2",NA,"R (>= 3.1.0)",NA,NA,"knitr, rmarkdown (>= 0.2.65), testthat, covr",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.0"
+"lifecycle","lifecycle","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.3",NA,"R (>= 3.4)","cli (>= 3.4.0), glue, rlang (>= 1.0.6)",NA,"covr, crayon, knitr, lintr, rmarkdown, testthat (>= 3.0.1),
+tibble, tidyverse, tools, vctrs, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"limma","limma","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.54.2",NA,"R (>= 3.6.0)","grDevices, graphics, stats, utils, methods",NA,"affy, AnnotationDbi, BiasedUrn, Biobase, ellipse, GO.db,
+gplots, illuminaio, locfit, MASS, org.Hs.eg.db, splines,
+statmod (>= 1.2.2), vsn",NA,"GPL (>=2)",NA,NA,NA,NA,"yes","4.2.1"
+"listenv","listenv","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.9.0",NA,"R (>= 3.1.2)",NA,NA,"R.utils, R.rsp, markdown",NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.1"
+"lobstr","lobstr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.1",NA,"R (>= 3.2)","crayon, Rcpp, rlang (>= 0.3.0)","Rcpp","covr, pillar, pkgdown, testthat",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.0"
+"locfit","locfit","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5-9.7",NA,"R (>= 4.1.0)","lattice",NA,"interp, gam",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"lubridate","lubridate","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.9.2",NA,"methods, R (>= 3.2)","generics, timechange (>= 0.1.1)",NA,"covr, knitr, rmarkdown, testthat (>= 2.1.0), vctrs (>= 0.5.0)","chron, data.table, timeDate, tis, zoo","GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"MafDb.gnomAD.r2.1.GRCh38","MafDb.gnomAD.r2.1.GRCh38","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.10.0",NA,"R (>= 3.5.0), GenomicScores (>= 1.9.6)","utils, S4Vectors, IRanges, GenomicRanges, GenomeInfoDb,
+BSgenome",NA,"SNPlocs.Hsapiens.dbSNP149.GRCh38",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"MafH5.gnomAD.v3.1.2.GRCh38","MafH5.gnomAD.v3.1.2.GRCh38","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.15.0",NA,"R (>= 4.0.0), GenomicScores (>= 2.7.2)","utils, S4Vectors, IRanges, GenomicRanges, GenomeInfoDb,
+BSgenome, rhdf5, HDF5Array",NA,"SNPlocs.Hsapiens.dbSNP149.GRCh38",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"magrittr","magrittr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.3",NA,"R (>= 3.4.0)",NA,NA,"covr, knitr, rlang, rmarkdown, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"maps","maps","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.4.1",NA,"R (>= 3.5.0)","graphics, utils",NA,"mapproj (>= 1.2-0), mapdata (>= 2.3.0), sp, rnaturalearth",NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.1"
+"MASS","MASS","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","7.3-58.3","recommended","R (>= 3.3.0), grDevices, graphics, stats, utils","methods",NA,"lattice, nlme, nnet, survival",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"Matrix","Matrix","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5-3","recommended","R (>= 3.5.0), methods","graphics, grid, lattice, stats, utils",NA,"expm, MASS","MatrixModels, graph, SparseM, sfsmisc, igraph, maptools, sp,
+spdep","GPL (>= 2) | file LICENCE",NA,NA,NA,NA,"yes","4.2.1"
+"MatrixGenerics","MatrixGenerics","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.10.0",NA,"matrixStats (>= 0.60.1)","methods",NA,"sparseMatrixStats, DelayedMatrixStats, SummarizedExperiment,
+testthat (>= 2.1.0), Matrix",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"MatrixModels","MatrixModels","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5-1",NA,"R (>= 3.6.0)","stats, methods, Matrix (>= 1.4-2)",NA,NA,NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.1"
+"matrixStats","matrixStats","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.63.0",NA,"R (>= 2.12.0)",NA,NA,"base64enc, ggplot2, knitr, markdown, microbenchmark,
+R.devices, R.rsp",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"memoise","memoise","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.1",NA,NA,"rlang (>= 0.4.10), cachem",NA,"digest, aws.s3, covr, googleAuthR, googleCloudStorageR, httr,
+testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"methods","methods","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"utils, stats",NA,"codetools",NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"mgcv","mgcv","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8-40",NA,"R (>= 3.6.0), nlme (>= 3.1-64)","methods, stats, graphics, Matrix, splines, utils",NA,"parallel, survival, MASS",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"mime","mime","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.12",NA,NA,"tools",NA,NA,NA,"GPL",NA,NA,NA,NA,"yes","4.2.0"
+"miniUI","miniUI","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1.1.1",NA,NA,"shiny (>= 0.13), htmltools (>= 0.3), utils",NA,NA,NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"ModelMetrics","ModelMetrics","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.2.2",NA,"R (>= 3.2.2)","Rcpp, data.table","Rcpp","testthat",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"modelr","modelr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1.11",NA,"R (>= 3.2)","broom, magrittr, purrr (>= 0.2.2), rlang (>= 1.0.6), tibble,
+tidyr (>= 0.8.0), tidyselect, vctrs",NA,"compiler, covr, ggplot2, testthat (>= 3.0.0)",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"munsell","munsell","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5.0",NA,NA,"colorspace, methods",NA,"ggplot2, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"nlme","nlme","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.1-162","recommended","R (>= 3.5.0)","graphics, stats, utils, lattice",NA,"Hmisc, MASS, SASmixed",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"nnet","nnet","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","7.3-18","recommended","R (>= 3.0.0), stats, utils",NA,NA,"MASS",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"numDeriv","numDeriv","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2016.8-1.1",NA,"R (>= 2.11.1)",NA,NA,NA,NA,"GPL-2",NA,NA,NA,NA,"no","4.2.0"
+"openssl","openssl","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.5",NA,NA,"askpass",NA,"curl, testthat (>= 2.1.0), digest, knitr, rmarkdown,
+jsonlite, jose, sodium",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"org.Hs.eg.db","org.Hs.eg.db","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.16.0",NA,"R (>= 2.7.0), methods, AnnotationDbi (>= 1.59.1)",NA,NA,"DBI, annotate, RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"OrganismDbi","OrganismDbi","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.40.0",NA,"R (>= 2.14.0), methods, BiocGenerics (>= 0.15.10),
+AnnotationDbi (>= 1.33.15), GenomicFeatures (>= 1.39.4)","Biobase, BiocManager, GenomicRanges (>= 1.31.13), graph,
+IRanges, RBGL, DBI, S4Vectors (>= 0.9.25), stats",NA,"Homo.sapiens, Rattus.norvegicus, BSgenome.Hsapiens.UCSC.hg19,
+AnnotationHub, FDb.UCSC.tRNAs, mirbase.db, rtracklayer,
+biomaRt, RUnit, RMariaDB",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"OUTRIDER","OUTRIDER","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.17.2",NA,"R (>= 3.6), BiocParallel, GenomicFeatures,
+SummarizedExperiment, data.table, methods","BBmisc, BiocGenerics, DESeq2 (>= 1.16.1), generics,
+GenomicRanges, ggplot2, ggrepel, grDevices, heatmaply,
+pheatmap, graphics, IRanges, matrixStats, plotly, plyr,
+pcaMethods, PRROC, RColorBrewer, reshape2, S4Vectors, scales,
+splines, stats, utils","Rcpp, RcppArmadillo","testthat, knitr, rmarkdown, BiocStyle,
+TxDb.Hsapiens.UCSC.hg19.knownGene, org.Hs.eg.db, RMariaDB,
+AnnotationDbi, beeswarm, covr, GenomeInfoDb, ggbio",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"parallel","parallel","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"tools, compiler",NA,"methods","snow, nws, Rmpi","Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"parallelly","parallelly","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.34.0",NA,NA,"parallel, tools, utils",NA,NA,NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.1"
+"pbdZMQ","pbdZMQ","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3-9",NA,"R (>= 3.5.0)",NA,NA,NA,NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"pcaMethods","pcaMethods","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.90.0",NA,"Biobase, methods","BiocGenerics, Rcpp (>= 0.11.3), MASS","Rcpp","matrixStats, lattice, ggplot2",NA,"GPL (>= 3)",NA,NA,NA,NA,"yes","4.2.1"
+"pheatmap","pheatmap","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.12",NA,"R (>= 2.0)","grid, RColorBrewer, scales, gtable, stats, grDevices, graphics",NA,NA,NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"pillar","pillar","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8.1",NA,NA,"cli (>= 2.3.0), fansi, glue, lifecycle, rlang (>= 1.0.2), utf8
+(>= 1.1.0), utils, vctrs (>= 0.3.8)",NA,"bit64, debugme, DiagrammeR, dplyr, formattable, ggplot2,
+knitr, lubridate, nanotime, nycflights13, palmerpenguins,
+rmarkdown, scales, stringi, survival, testthat (>= 3.1.1),
+tibble, units (>= 0.7.2), vdiffr, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"pkgbuild","pkgbuild","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.1",NA,"R (>= 3.1)","callr (>= 3.2.0), cli, crayon, desc, prettyunits, R6,
+rprojroot, withr (>= 2.3.0)",NA,"Rcpp, cpp11, testthat, covr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"pkgconfig","pkgconfig","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.3",NA,NA,"utils",NA,"covr, testthat, disposables (>= 1.0.3)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"pkgdown","pkgdown","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.6",NA,"R (>= 3.1.0)","bslib (>= 0.3.1), callr (>= 2.0.2), cli, desc, digest, downlit
+(>= 0.4.0), fs (>= 1.4.0), httr (>= 1.4.2), jsonlite, magrittr,
+memoise, purrr, ragg, rlang (>= 1.0.0), rmarkdown (>=
+1.1.9007), tibble, whisker, withr (>= 2.4.3), xml2 (>= 1.3.1),
+yaml",NA,"covr, diffviewer, evaluate, htmltools, htmlwidgets, knitr,
+lifecycle, methods, openssl, pkgload (>= 1.0.2), rsconnect,
+rstudioapi, rticles, sass, testthat (>= 3.1.3), tools",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"pkgload","pkgload","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.2",NA,"R (>= 3.4.0)","cli (>= 3.3.0), crayon, desc, fs, glue, methods, rlang (>=
+1.0.3), rprojroot, utils, withr (>= 2.4.3)",NA,"bitops, covr, mathjaxr, mockr, pak, pkgbuild, Rcpp, remotes,
+rstudioapi, testthat (>= 3.1.0)",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.2"
+"plogr","plogr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.0",NA,NA,NA,NA,"Rcpp",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"plotly","plotly","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.10.1",NA,"R (>= 3.2.0), ggplot2 (>= 3.0.0)","tools, scales, httr (>= 1.3.0), jsonlite (>= 1.6), magrittr,
+digest, viridisLite, base64enc, htmltools (>= 0.3.6),
+htmlwidgets (>= 1.5.2.9001), tidyr (>= 1.0.0), RColorBrewer,
+dplyr, vctrs, tibble, lazyeval (>= 0.2.0), rlang (>= 0.4.10),
+crosstalk, purrr, data.table, promises",NA,"MASS, maps, hexbin, ggthemes, GGally, ggalluvial, testthat,
+knitr, devtools, shiny (>= 1.1.0), shinytest (>= 1.3.0), curl,
+rmarkdown, Cairo, broom, webshot, listviewer, dendextend,
+maptools, rgeos, sf, png, IRdisplay, processx, plotlyGeoAssets,
+forcats, palmerpenguins, rversions, reticulate, rsvg",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"plyr","plyr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8.7",NA,"R (>= 3.1.0)","Rcpp (>= 0.11.0)","Rcpp","abind, covr, doParallel, foreach, iterators, itertools,
+tcltk, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"png","png","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1-8",NA,"R (>= 2.9.0)",NA,NA,NA,NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"polyclip","polyclip","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.10-4",NA,"R (>= 3.0.0)",NA,NA,NA,NA,"BSL",NA,NA,NA,NA,"yes","4.2.1"
+"polylabelr","polylabelr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.0",NA,"R (>= 3.3.0)","Rcpp","Rcpp","covr, testthat, spelling, sf",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"praise","praise","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.0",NA,NA,NA,NA,"testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"prettyunits","prettyunits","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.1",NA,NA,NA,NA,"codetools, covr, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"pROC","pROC","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.18.0",NA,"R (>= 2.14)","methods, plyr, Rcpp (>= 0.11.1)","Rcpp","microbenchmark, tcltk, MASS, logcondens, doParallel,
+testthat, vdiffr, ggplot2",NA,"GPL (>= 3)",NA,NA,NA,NA,"yes","4.2.0"
+"processx","processx","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.8.0",NA,"R (>= 3.4.0)","ps (>= 1.2.0), R6, utils",NA,"callr (>= 3.7.0), cli (>= 3.3.0), codetools, covr, curl,
+debugme, parallel, rlang (>= 1.0.2), testthat (>= 3.0.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"prodlim","prodlim","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2019.11.13",NA,"R (>= 2.9.0)","Rcpp (>= 0.11.5), stats, grDevices, graphics, survival,
+KernSmooth, lava","Rcpp",NA,NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"profvis","profvis","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.7",NA,"R (>= 3.0)","htmlwidgets (>= 0.3.2), stringr",NA,"knitr, ggplot2, rmarkdown, testthat, devtools, shiny,
+htmltools",NA,"GPL-3 | file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"progress","progress","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.2",NA,NA,"hms, prettyunits, R6, crayon",NA,"Rcpp, testthat, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"progressr","progressr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.13.0",NA,"R (>= 3.5.0)","digest, utils",NA,"graphics, tcltk, beepr, cli, crayon, pbmcapply, progress,
+purrr, foreach, plyr, doFuture, future, future.apply, furrr,
+RPushbullet, rstudioapi, shiny, commonmark, base64enc, tools",NA,"GPL (>= 3)",NA,NA,NA,NA,"no","4.2.1"
+"promises","promises","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.0.1",NA,NA,"R6, Rcpp, later, rlang, stats, magrittr","later, Rcpp","testthat, future (>= 1.21.0), fastmap (>= 1.1.0), purrr,
+knitr, rmarkdown, vembedr, spelling",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"ProtGenerics","ProtGenerics","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.30.0",NA,"methods",NA,NA,"testthat",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"proxy","proxy","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4-27",NA,"R (>= 3.4.0)","stats, utils",NA,"cba",NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.1"
+"PRROC","PRROC","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.1",NA,NA,NA,NA,"testthat, ggplot2, ROCR",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"pryr","pryr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1.5",NA,"R (>= 3.1.0)","stringr, codetools, methods, Rcpp (>= 0.11.0), lobstr","Rcpp","testthat (>= 0.8.0)",NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.0"
+"ps","ps","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.7.2",NA,"R (>= 3.4)","utils",NA,"callr, covr, curl, pillar, pingr, processx (>= 3.1.0), R6,
+rlang, testthat (>= 3.0.0),",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"purrr","purrr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.1",NA,"R (>= 3.4.0)","cli (>= 3.4.0), lifecycle (>= 1.0.3), magrittr (>= 1.5.0),
+rlang (>= 0.4.10), vctrs (>= 0.5.0)","cli","covr, dplyr (>= 0.7.8), httr, knitr, lubridate, rmarkdown,
+testthat (>= 3.0.0), tibble, tidyselect",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"qap","qap","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1-2",NA,NA,NA,NA,"testthat",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"quantmod","quantmod","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.20",NA,"R (>= 3.2.0), xts(>= 0.9-0), zoo, TTR(>= 0.2), methods","curl",NA,"DBI,RMySQL,RSQLite,timeSeries,xml2,downloader,jsonlite(>=
+1.1)",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.0"
+"R.methodsS3","R.methodsS3","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8.2",NA,"R (>= 2.13.0)","utils",NA,"codetools",NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.1"
+"R.oo","R.oo","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.25.0",NA,"R (>= 2.13.0), R.methodsS3 (>= 1.8.1)","methods, utils",NA,"tools",NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.1"
+"R.utils","R.utils","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.12.2",NA,"R (>= 2.14.0), R.oo","methods, utils, tools, R.methodsS3",NA,"datasets, digest (>= 0.6.10)",NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"no","4.2.1"
+"R6","R6","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.5.1",NA,"R (>= 3.0)",NA,NA,"testthat, pryr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"ragg","ragg","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.4",NA,NA,"systemfonts (>= 1.0.3), textshaping (>= 0.3.0)","systemfonts, textshaping","covr, graphics, grid, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"randomForest","randomForest","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.7-1.1",NA,"R (>= 4.1.0), stats",NA,NA,"RColorBrewer, MASS",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"rappdirs","rappdirs","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.3",NA,"R (>= 3.2)",NA,NA,"roxygen2, testthat (>= 3.0.0), covr, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"RBGL","RBGL","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.74.0",NA,"graph, methods","methods","BH","Rgraphviz, XML, RUnit, BiocGenerics",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"rbokeh","rbokeh","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5.2",NA,NA,"htmlwidgets (>= 0.5), maps, methods, jsonlite, digest, hexbin,
+lazyeval, pryr, magrittr, scales, gistr",NA,"testthat, data.table, lattice, lintr, roxygen2 (>= 5.0.0),
+latticeExtra, knitr, rmarkdown, markdown","shiny (>= 0.12)","MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"rcmdcheck","rcmdcheck","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.0",NA,NA,"callr (>= 3.1.1.9000), cli (>= 3.0.0), curl, desc (>= 1.2.0),
+digest, pkgbuild, prettyunits, R6, rprojroot, sessioninfo (>=
+1.1.1), utils, withr, xopen",NA,"covr, knitr, mockery, processx, ps, rmarkdown, svglite,
+testthat, webfakes",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"RColorBrewer","RColorBrewer","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1-3",NA,"R (>= 2.0.0)",NA,NA,NA,NA,"Apache License 2.0",NA,NA,NA,NA,"no","4.2.0"
+"Rcpp","Rcpp","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.10",NA,NA,"methods, utils",NA,"tinytest, inline, rbenchmark, pkgKitten (>= 0.1.2)",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"RcppArmadillo","RcppArmadillo","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.11.4.4.0",NA,"R (>= 3.3.0)","Rcpp (>= 0.11.0), stats, utils, methods","Rcpp","tinytest, Matrix (>= 1.3.0), pkgKitten, reticulate, slam",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"RcppEigen","RcppEigen","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.3.9.2",NA,NA,"Matrix (>= 1.1-0), Rcpp (>= 0.11.0), stats, utils","Rcpp","inline, tinytest, pkgKitten, microbenchmark",NA,"GPL (>= 2) | file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"RCurl","RCurl","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.98-1.10",NA,"R (>= 3.4.0), methods","bitops",NA,"XML",NA,"BSD_3_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"readr","readr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.4",NA,"R (>= 3.5)","cli (>= 3.2.0), clipr, crayon, hms (>= 0.4.1), lifecycle (>=
+0.2.0), methods, R6, rlang, tibble, utils, vroom (>= 1.6.0)","cpp11, tzdb (>= 0.1.1)","covr, curl, datasets, knitr, rmarkdown, spelling, stringi,
+testthat (>= 3.1.2), tzdb (>= 0.1.1), waldo, withr, xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"readxl","readxl","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.2",NA,"R (>= 3.5)","cellranger, tibble (>= 2.0.1), utils","cpp11 (>= 0.4.0), progress","covr, knitr, rmarkdown, testthat (>= 3.1.6), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"recipes","recipes","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.0",NA,"dplyr, R (>= 3.1)","ellipsis, generics (>= 0.1.0.9000), glue, gower, hardhat (>=
+0.1.6.9001), ipred (>= 0.9-12), lifecycle, lubridate, magrittr,
+Matrix, purrr (>= 0.2.3), rlang (>= 0.4.0), stats, tibble,
+tidyr (>= 1.0.0), tidyselect (>= 1.1.0), timeDate, utils,
+vctrs, withr",NA,"covr, ddalpha, dials (>= 0.0.10.9001), ggplot2, igraph,
+kernlab, knitr, modeldata, parsnip (>= 0.1.7), RANN, RcppRoll,
+rmarkdown, rpart, rsample, RSpectra, testthat (>= 3.0.0),
+workflows, xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"registry","registry","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5-1",NA,"R (>= 2.6.0)","utils",NA,NA,NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"rematch","rematch","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.1",NA,NA,NA,NA,"covr, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"rematch2","rematch2","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.2",NA,NA,"tibble",NA,"covr, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"remotes","remotes","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.4.2",NA,"R (>= 3.0.0)","methods, stats, tools, utils",NA,"brew, callr, codetools, curl, covr, git2r (>= 0.23.0), knitr,
+mockery, pkgbuild (>= 1.0.1), pingr, rmarkdown, rprojroot,
+testthat, webfakes, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"repr","repr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.6",NA,"R (>= 3.0.1)","utils, grDevices, htmltools, jsonlite, pillar (>= 1.4.0),
+base64enc",NA,"methods, highr, Cairo, stringr, testthat (>= 3.0.0), leaflet","data.table, tibble, htmlwidgets, vegalite, plotly, geojsonio","GPL (>= 3)",NA,NA,NA,NA,"no","4.2.1"
+"reprex","reprex","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.2",NA,"R (>= 3.4)","callr (>= 3.6.0), cli (>= 3.2.0), clipr (>= 0.4.0), fs, glue,
+knitr (>= 1.23), lifecycle, rlang (>= 1.0.0), rmarkdown,
+rstudioapi, utils, withr (>= 2.3.0)",NA,"covr, fortunes, miniUI, mockr, rprojroot, sessioninfo, shiny,
+spelling, styler (>= 1.2.0), testthat (>= 3.0.2)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"reshape","reshape","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.8.9",NA,"R (>= 2.6.1)","plyr",NA,NA,NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"reshape2","reshape2","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.4",NA,"R (>= 3.1)","plyr (>= 1.8.1), Rcpp, stringr","Rcpp","covr, lattice, testthat (>= 0.8.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"restfulr","restfulr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.0.15",NA,"R (>= 3.4.0), methods","XML, RCurl, rjson, S4Vectors (>= 0.13.15), yaml",NA,"getPass, rsolr, RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"rex","rex","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.1",NA,NA,"lazyeval",NA,"covr, dplyr, ggplot2, Hmisc, knitr, magrittr, rmarkdown,
+roxygen2, rvest, stringr, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"rhdf5","rhdf5","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.42.0",NA,"R (>= 4.0.0), methods","Rhdf5lib (>= 1.13.4), rhdf5filters","Rhdf5lib","bit64, BiocStyle, knitr, rmarkdown, testthat, microbenchmark,
+dplyr, ggplot2, mockery",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"rhdf5filters","rhdf5filters","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.10.1",NA,NA,NA,"Rhdf5lib","BiocStyle, knitr, rmarkdown, testthat (>= 2.1.0), rhdf5 (>=
+2.34.0)",NA,"BSD_2_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"Rhdf5lib","Rhdf5lib","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.20.0",NA,"R (>= 4.0.0)",NA,NA,"BiocStyle, knitr, rmarkdown, tinytest, mockery",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"Rhtslib","Rhtslib","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.0",NA,NA,"zlibbioc","zlibbioc","knitr, rmarkdown, BiocStyle",NA,"LGPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"rjson","rjson","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.21",NA,"R (>= 4.0.0)",NA,NA,NA,NA,"GPL-2",NA,NA,NA,NA,"yes","4.2.1"
+"rlang","rlang","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1.0",NA,"R (>= 3.5.0)","utils",NA,"cli (>= 3.1.0), covr, crayon, fs, glue, knitr, magrittr,
+methods, pillar, rmarkdown, stats, testthat (>= 3.0.0), tibble,
+usethis, vctrs (>= 0.2.3), withr","winch","MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"rmarkdown","rmarkdown","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.14",NA,"R (>= 3.0)","bslib (>= 0.2.5.1), evaluate (>= 0.13), htmltools (>= 0.3.5),
+jquerylib, jsonlite, knitr (>= 1.22), methods, stringr (>=
+1.2.0), tinytex (>= 0.31), tools, utils, xfun (>= 0.30), yaml
+(>= 2.1.19)",NA,"digest, dygraphs, fs, rsconnect, downlit (>= 0.4.0), katex
+(>= 1.4.0), sass (>= 0.4.0), shiny (>= 1.6.0), testthat (>=
+3.0.3), tibble, tufte, vctrs, withr (>= 2.4.2)",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.0"
+"roxygen2","roxygen2","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","7.2.2",NA,"R (>= 3.3)","brew, cli (>= 3.3.0), commonmark, desc (>= 1.2.0), digest,
+knitr, methods, pkgload (>= 1.0.2), purrr (>= 0.3.3), R6 (>=
+2.1.2), rlang (>= 1.0.0), stringi, stringr (>= 1.0.0), utils,
+withr, xml2","cpp11","covr, R.methodsS3, R.oo, rmarkdown (>= 2.16), testthat (>=
+3.1.2), yaml",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.2"
+"rpart","rpart","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.1.16",NA,"R (>= 2.15.0), graphics, stats, grDevices",NA,NA,"survival",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.0"
+"rprojroot","rprojroot","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.3",NA,"R (>= 3.0.0)",NA,NA,"covr, knitr, lifecycle, mockr, rmarkdown, testthat (>=
+3.0.0), withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"Rsamtools","Rsamtools","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.14.0",NA,"methods, GenomeInfoDb (>= 1.1.3), GenomicRanges (>= 1.31.8),
+Biostrings (>= 2.47.6), R (>= 3.5.0)","utils, BiocGenerics (>= 0.25.1), S4Vectors (>= 0.17.25),
+IRanges (>= 2.13.12), XVector (>= 0.19.7), zlibbioc, bitops,
+BiocParallel, stats","Rhtslib (>= 1.99.3), S4Vectors, IRanges, XVector, Biostrings","GenomicAlignments, ShortRead (>= 1.19.10), GenomicFeatures,
+TxDb.Dmelanogaster.UCSC.dm3.ensGene,
+TxDb.Hsapiens.UCSC.hg18.knownGene, RNAseqData.HNRNPC.bam.chr14,
+BSgenome.Hsapiens.UCSC.hg19, RUnit, BiocStyle",NA,"Artistic-2.0 | file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"RSQLite","RSQLite","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.2.20",NA,"R (>= 3.1.0)","bit64, blob (>= 1.2.0), DBI (>= 1.1.0), memoise, methods,
+pkgconfig, Rcpp (>= 1.0.7)","plogr (>= 0.2.0), Rcpp","callr, DBItest (>= 1.7.2.9001), gert, gh, hms, knitr,
+magrittr, rmarkdown, rvest, testthat (>= 3.0.0), withr, xml2",NA,"LGPL (>= 2.1)",NA,NA,NA,NA,"yes","4.2.1"
+"rstudioapi","rstudioapi","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.14",NA,NA,NA,NA,"testthat, knitr, rmarkdown, clipr, covr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"Rsubread","Rsubread","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.12.3",NA,NA,"grDevices, stats, utils, Matrix",NA,NA,NA,"GPL (>=3)",NA,NA,NA,NA,"yes","4.2.1"
+"rtracklayer","rtracklayer","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.58.0",NA,"R (>= 3.5.0), methods, GenomicRanges (>= 1.37.2)","XML (>= 1.98-0), BiocGenerics (>= 0.35.3), S4Vectors (>=
+0.23.18), IRanges (>= 2.13.13), XVector (>= 0.19.7),
+GenomeInfoDb (>= 1.15.2), Biostrings (>= 2.47.6), zlibbioc,
+RCurl (>= 1.4-2), Rsamtools (>= 1.31.2), GenomicAlignments (>=
+1.15.6), BiocIO, tools, restfulr (>= 0.0.13)","S4Vectors, IRanges, XVector","BSgenome (>= 1.33.4), humanStemCell, microRNA (>= 1.1.1),
+genefilter, limma, org.Hs.eg.db, hgu133plus2.db,
+GenomicFeatures, BSgenome.Hsapiens.UCSC.hg19,
+TxDb.Hsapiens.UCSC.hg19.knownGene, RUnit",NA,"Artistic-2.0 + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"RUnit","RUnit","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.32",NA,"R (>= 2.5.0), utils (>= 2.5.0), methods (>= 2.5.0), graphics
+(>= 2.5.0)",NA,NA,"XML (>= 3.1.0)",NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"rversions","rversions","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.2",NA,NA,"curl, utils, xml2 (>= 1.0.0)",NA,"covr, mockery, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"rvest","rvest","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.3",NA,"R (>= 3.2)","glue, cli, httr (>= 0.5), lifecycle (>= 1.0.0), magrittr,
+rlang (>= 1.0.0), selectr, tibble, xml2 (>= 1.3), withr",NA,"covr, knitr, readr, repurrrsive, rmarkdown, spelling, stringi
+(>= 0.3.1), testthat (>= 3.0.2), webfakes",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"S4Vectors","S4Vectors","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.36.1",NA,"R (>= 4.0.0), methods, utils, stats, stats4, BiocGenerics (>=
+0.37.0)",NA,NA,"IRanges, GenomicRanges, SummarizedExperiment, Matrix,
+DelayedArray, ShortRead, graph, data.table, RUnit, BiocStyle",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"sass","sass","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.1",NA,NA,"fs, rlang (>= 0.4.10), htmltools (>= 0.5.1), R6, rappdirs",NA,"testthat, knitr, rmarkdown, withr, shiny, curl",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"scales","scales","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.0",NA,"R (>= 3.2)","farver (>= 2.0.3), labeling, lifecycle, munsell (>= 0.5), R6,
+RColorBrewer, rlang (>= 1.0.0), viridisLite",NA,"bit64, covr, dichromat, ggplot2, hms (>= 0.5.0), stringi,
+testthat (>= 3.0.0), waldo (>= 0.4.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"selectr","selectr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4-2",NA,"R (>= 3.0)","methods, stringr, R6",NA,"testthat, XML, xml2",NA,"BSD_3_clause + file LICENCE",NA,NA,NA,NA,"no","4.2.1"
+"seriation","seriation","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.1",NA,"R (>= 2.14.0)","stats, grDevices, grid, TSP, qap, cluster, gclus, colorspace,
+MASS, ca, registry",NA,"DendSer, GA, Rtsne, dbscan, umap, testthat, dendextend,
+ggplot2, scales",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"sessioninfo","sessioninfo","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.2",NA,"R (>= 2.10)","cli (>= 3.1.0), tools, utils",NA,"callr, covr, mockery, reticulate, rmarkdown, testthat, withr",NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"SGSeq","SGSeq","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.32.0",NA,"R (>= 4.0), IRanges (>= 2.13.15), GenomicRanges (>= 1.31.10),
+Rsamtools (>= 1.31.2), SummarizedExperiment, methods","AnnotationDbi, BiocGenerics (>= 0.31.5), Biostrings (>=
+2.47.6), GenomicAlignments (>= 1.15.7), GenomicFeatures (>=
+1.31.5), GenomeInfoDb, RUnit, S4Vectors (>= 0.23.19),
+grDevices, graphics, igraph, parallel, rtracklayer (>= 1.39.7),
+stats",NA,"BiocStyle, BSgenome.Hsapiens.UCSC.hg19,
+TxDb.Hsapiens.UCSC.hg19.knownGene, knitr, rmarkdown",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"shape","shape","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.4.6",NA,"R (>= 2.01)","stats, graphics, grDevices",NA,NA,NA,"GPL (>= 3)",NA,NA,NA,NA,"no","4.2.0"
+"shiny","shiny","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.7.1",NA,"R (>= 3.0.2), methods","utils, grDevices, httpuv (>= 1.5.2), mime (>= 0.3), jsonlite
+(>= 0.9.16), xtable, fontawesome (>= 0.2.1), htmltools (>=
+0.5.2), R6 (>= 2.0), sourcetools, later (>= 1.0.0), promises
+(>= 1.1.0), tools, crayon, rlang (>= 0.4.10), fastmap (>=
+1.1.0), withr, commonmark (>= 1.7), glue (>= 1.3.2), bslib (>=
+0.3.0), cachem, ellipsis, lifecycle (>= 0.2.0)",NA,"datasets, Cairo (>= 1.5-5), testthat (>= 3.0.0), knitr (>=
+1.6), markdown, rmarkdown, ggplot2, reactlog (>= 1.0.0),
+magrittr, shinytest (>= 1.4.0.9003), yaml, future, dygraphs,
+ragg, showtext, sass",NA,"GPL-3 | file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"slam","slam","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1-50",NA,"R (>= 3.4.0)","stats",NA,NA,"Matrix, SparseM, spam","GPL-2",NA,NA,NA,NA,"yes","4.2.1"
+"snow","snow","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4-4",NA,"R (>= 2.13.1), utils",NA,NA,"rlecuyer","Rmpi","GPL",NA,NA,NA,NA,"no","4.2.1"
+"snpStats","snpStats","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.48.0",NA,"R(>= 2.10.0), survival, Matrix, methods","graphics, grDevices, stats, utils, BiocGenerics, zlibbioc",NA,"hexbin",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"sourcetools","sourcetools","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.1.7",NA,"R (>= 3.0.2)",NA,NA,"testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"sparseMatrixStats","sparseMatrixStats","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.10.0",NA,"MatrixGenerics (>= 1.5.3)","Rcpp, Matrix, matrixStats (>= 0.60.0), methods","Rcpp","testthat (>= 2.1.0), knitr, bench, rmarkdown, BiocStyle",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"spatial","spatial","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","7.3-15",NA,"R (>= 3.0.0), graphics, stats, utils",NA,NA,"MASS",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.0"
+"splines","splines","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"graphics, stats",NA,"Matrix, methods",NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"SQUAREM","SQUAREM","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2021.1",NA,"R (>= 3.0)",NA,NA,"setRNG",NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.0"
+"stats","stats","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"utils, grDevices, graphics",NA,"MASS, Matrix, SuppDists, methods, stats4",NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"stats4","stats4","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"graphics, methods, stats",NA,NA,NA,"Part of R 4.2.1",NA,NA,NA,NA,NA,"4.2.1"
+"stringi","stringi","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.7.12",NA,"R (>= 3.1)","tools, utils, stats",NA,NA,NA,"file LICENSE","yes",NA,NA,NA,"yes","4.2.1"
+"stringr","stringr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5.0",NA,"R (>= 3.3)","cli, glue (>= 1.6.1), lifecycle (>= 1.0.3), magrittr, rlang
+(>= 1.0.0), stringi (>= 1.5.3), vctrs",NA,"covr, htmltools, htmlwidgets, knitr, rmarkdown, testthat (>=
+3.0.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"SummarizedExperiment","SummarizedExperiment","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.28.0",NA,"R (>= 4.0.0), methods, MatrixGenerics (>= 1.1.3),
+GenomicRanges (>= 1.41.5), Biobase","utils, stats, tools, Matrix, BiocGenerics (>= 0.37.0),
+S4Vectors (>= 0.33.7), IRanges (>= 2.23.9), GenomeInfoDb (>=
+1.13.1), DelayedArray (>= 0.15.10)",NA,"HDF5Array (>= 1.7.5), annotate, AnnotationDbi, hgu95av2.db,
+GenomicFeatures, TxDb.Hsapiens.UCSC.hg19.knownGene, jsonlite,
+rhdf5, airway (>= 1.15.1), BiocStyle, knitr, rmarkdown, RUnit,
+testthat, digest",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"survival","survival","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.3-1",NA,"R (>= 3.5.0)","graphics, Matrix, methods, splines, stats, utils",NA,NA,NA,"LGPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"svglite","svglite","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.1",NA,"R (>= 3.0.0)","systemfonts (>= 1.0.0)","cpp11, systemfonts","covr, fontquiver (>= 0.2.0), htmltools, knitr, rmarkdown,
+testthat, xml2 (>= 1.0.0)",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.1"
+"sys","sys","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.4",NA,NA,NA,NA,"unix (>= 1.4), spelling, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"systemfonts","systemfonts","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.4",NA,"R (>= 3.2.0)",NA,"cpp11 (>= 0.2.1)","testthat (>= 2.1.0), covr, knitr, rmarkdown, tools",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"tcltk","tcltk","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,"utils",NA,NA,NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"testthat","testthat","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.1.5",NA,"R (>= 3.1)","brio, callr (>= 3.5.1), cli (>= 3.4.0), desc, digest, ellipsis
+(>= 0.2.0), evaluate, jsonlite, lifecycle, magrittr, methods,
+pkgload, praise, processx, ps (>= 1.3.4), R6 (>= 2.2.0), rlang
+(>= 1.0.1), utils, waldo (>= 0.4.0), withr (>= 2.4.3)",NA,"covr, curl (>= 0.9.5), diffviewer (>= 0.1.0), knitr, mockery,
+rmarkdown, rstudioapi, shiny, usethis, vctrs (>= 0.1.0), xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"textshape","textshape","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.7.3",NA,"R (>= 3.4.0)","data.table, slam, stats, stringi, utils",NA,"testthat",NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"textshaping","textshaping","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.6",NA,"R (>= 3.2.0)","systemfonts (>= 1.0.0)","cpp11 (>= 0.2.1), systemfonts (>= 1.0.0)","covr, knitr, rmarkdown",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"tibble","tibble","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.2.1",NA,"R (>= 3.4.0)","fansi (>= 0.4.0), lifecycle (>= 1.0.0), magrittr, methods,
+pillar (>= 1.8.1), pkgconfig, rlang (>= 1.0.2), utils, vctrs
+(>= 0.4.2)",NA,"bench, bit64, blob, brio, callr, cli, covr, crayon (>=
+1.3.4), DiagrammeR, dplyr, evaluate, formattable, ggplot2,
+here, hms, htmltools, knitr, lubridate, mockr, nycflights13,
+pkgbuild, pkgload, purrr, rmarkdown, stringi, testthat (>=
+3.0.2), tidyr, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"tidyr","tidyr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.0",NA,"R (>= 3.4.0)","cli (>= 3.4.1), dplyr (>= 1.0.10), glue, lifecycle (>= 1.0.3),
+magrittr, purrr (>= 1.0.1), rlang (>= 1.0.4), stringr (>=
+1.5.0), tibble (>= 2.1.1), tidyselect (>= 1.2.0), utils, vctrs
+(>= 0.5.2)","cpp11 (>= 0.4.0)","covr, data.table, knitr, readr, repurrrsive (>= 1.1.0),
+rmarkdown, testthat (>= 3.0.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"tidyselect","tidyselect","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.0",NA,"R (>= 3.4)","cli (>= 3.3.0), glue (>= 1.3.0), lifecycle (>= 1.0.3), rlang
+(>= 1.0.4), vctrs (>= 0.4.1), withr",NA,"covr, crayon, dplyr, knitr, magrittr, rmarkdown, stringr,
+testthat (>= 3.1.1), tibble (>= 2.1.3)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"tidyverse","tidyverse","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.0.0.9000",NA,"R (>= 3.3)","broom (>= 1.0.3), conflicted (>= 1.2.0), cli (>= 3.6.0),
+dbplyr (>= 2.3.0), dplyr (>= 1.1.0), dtplyr (>= 1.2.2), forcats
+(>= 1.0.0), ggplot2 (>= 3.4.1), googledrive (>= 2.0.0),
+googlesheets4 (>= 1.0.1), haven (>= 2.5.1), hms (>= 1.1.2),
+httr (>= 1.4.4), jsonlite (>= 1.8.4), lubridate (>= 1.9.2),
+magrittr (>= 2.0.3), modelr (>= 0.1.10), pillar (>= 1.8.1),
+purrr (>= 1.0.1), ragg (>= 1.2.5), readr (>= 2.1.4), readxl (>=
+1.4.2), reprex (>= 2.0.2), rlang (>= 1.0.6), rstudioapi (>=
+0.14), rvest (>= 1.0.3), stringr (>= 1.5.0), tibble (>= 3.1.8),
+tidyr (>= 1.3.0), xml2 (>= 1.3.3)",NA,"covr (>= 3.6.1), feather (>= 0.3.5), glue (>= 1.6.2), mockr
+(>= 0.2.0), knitr (>= 1.41), rmarkdown (>= 2.20), testthat (>=
+3.1.6)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"timechange","timechange","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.2.0",NA,"R (>= 3.3)",NA,"cpp11 (>= 0.2.7)","testthat (>= 0.7.1.99), knitr",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"timeDate","timeDate","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3043.102",NA,"R (>= 2.15.1), graphics, utils, stats, methods",NA,NA,"date, RUnit",NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.0"
+"tinytex","tinytex","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.39",NA,NA,"xfun (>= 0.29)",NA,"testit, rstudioapi",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"tMAE","tMAE","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.4",NA,"R (>= 3.6), data.table","BiocGenerics, DESeq2, dplyr, GenomicRanges, GenomicScores,
+ggplot2, IRanges, magrittr, S4Vectors",NA,"BiocManager, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"tools","tools","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,NA,NA,"codetools, methods, xml2, curl, commonmark, knitr, xfun,
+mathjaxr",NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"triebeard","triebeard","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.0",NA,NA,"Rcpp","Rcpp","knitr, rmarkdown, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"TSP","TSP","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2-2",NA,"R (>= 3.5.0)","graphics, foreach, utils, stats, grDevices",NA,"sp, maps, maptools, doParallel, testthat",NA,"GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"TTR","TTR","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.24.3",NA,NA,"xts (>= 0.10-0), zoo, curl","xts","RUnit","quantmod","GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"TVTB","TVTB","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.24.0",NA,"R (>= 3.4), methods, utils, stats","AnnotationFilter, BiocGenerics (>= 0.25.1), BiocParallel,
+Biostrings, ensembldb, ensemblVEP, GenomeInfoDb, GenomicRanges,
+GGally, ggplot2, Gviz, limma, IRanges (>= 2.21.6), reshape2,
+Rsamtools, S4Vectors (>= 0.25.14), SummarizedExperiment,
+VariantAnnotation (>= 1.19.9)",NA,"EnsDb.Hsapiens.v75 (>= 0.99.7), shiny (>= 0.13.2.9005), DT
+(>= 0.1.67), rtracklayer, BiocStyle (>= 2.5.19), knitr (>=
+1.12), rmarkdown, testthat, covr, pander",NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"TxDb.Hsapiens.UCSC.hg19.knownGene","TxDb.Hsapiens.UCSC.hg19.knownGene","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.2.2",NA,"GenomicFeatures (>= 1.21.30)","AnnotationDbi",NA,NA,NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"TxDb.Hsapiens.UCSC.hg38.knownGene","TxDb.Hsapiens.UCSC.hg38.knownGene","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.16.0",NA,"GenomicFeatures (>= 1.49.6)","AnnotationDbi",NA,NA,NA,"Artistic-2.0",NA,NA,NA,NA,"no","4.2.1"
+"tzdb","tzdb","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.3.0",NA,"R (>= 3.4.0)",NA,"cpp11 (>= 0.4.2)","covr, testthat (>= 3.0.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"unix","unix","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.5.5",NA,NA,NA,NA,"testthat",NA,"MIT + file LICENSE",NA,NA,"unix",NA,"yes","4.2.1"
+"urlchecker","urlchecker","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.1",NA,"R (>= 3.3)","cli, curl, tools, xml2",NA,"covr",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"urltools","urltools","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.7.3",NA,"R (>= 2.10)","Rcpp, methods, triebeard","Rcpp","testthat, knitr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"usethis","usethis","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.1.6",NA,"R (>= 3.4)","cli (>= 3.0.1), clipr (>= 0.3.0), crayon, curl (>= 2.7), desc
+(>= 1.4.0), fs (>= 1.3.0), gert (>= 1.4.1), gh (>= 1.2.1), glue
+(>= 1.3.0), jsonlite, lifecycle (>= 1.0.0), purrr, rappdirs,
+rlang (>= 1.0.0), rprojroot (>= 1.2), rstudioapi, stats, utils,
+whisker, withr (>= 2.3.0), yaml",NA,"covr, knitr, magick, mockr, pkgload, rmarkdown, roxygen2 (>=
+7.1.2), spelling (>= 1.2), styler (>= 1.2.0), testthat (>=
+3.1.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"utf8","utf8","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.2.3",NA,"R (>= 2.10)",NA,NA,"cli, covr, knitr, rlang, rmarkdown, testthat (>= 3.0.0),
+withr",NA,"Apache License (== 2.0) | file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"utils","utils","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","4.2.1","base",NA,NA,NA,"methods, xml2, commonmark, knitr",NA,"Part of R 4.2.1",NA,NA,NA,NA,"yes","4.2.1"
+"uuid","uuid","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1-0",NA,"R (>= 2.9.0)",NA,NA,NA,NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"VariantAnnotation","VariantAnnotation","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.44.1",NA,"R (>= 4.0.0), methods, BiocGenerics (>= 0.37.0),
+MatrixGenerics, GenomeInfoDb (>= 1.15.2), GenomicRanges (>=
+1.41.5), SummarizedExperiment (>= 1.19.5), Rsamtools (>=
+1.99.0)","utils, DBI, zlibbioc, Biobase, S4Vectors (>= 0.27.12), IRanges
+(>= 2.23.9), XVector (>= 0.29.2), Biostrings (>= 2.57.2),
+AnnotationDbi (>= 1.27.9), rtracklayer (>= 1.39.7), BSgenome
+(>= 1.47.3), GenomicFeatures (>= 1.31.3)","S4Vectors, IRanges, XVector, Biostrings, Rhtslib (>= 1.99.3)","RUnit, AnnotationHub, BSgenome.Hsapiens.UCSC.hg19,
+TxDb.Hsapiens.UCSC.hg19.knownGene,
+SNPlocs.Hsapiens.dbSNP144.GRCh37, SIFT.Hsapiens.dbSNP132,
+SIFT.Hsapiens.dbSNP137, PolyPhen.Hsapiens.dbSNP131, snpStats,
+ggplot2, BiocStyle",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"vctrs","vctrs","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5.2",NA,"R (>= 3.3)","cli (>= 3.4.0), glue, lifecycle (>= 1.0.3), rlang (>= 1.0.6)",NA,"bit64, covr, crayon, dplyr (>= 0.8.5), generics, knitr,
+pillar (>= 1.4.4), pkgdown (>= 2.0.1), rmarkdown, testthat (>=
+3.0.0), tibble (>= 3.1.3), withr, xml2, waldo (>= 0.2.0),
+zeallot",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"VGAM","VGAM","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.1-8",NA,"R (>= 4.0.0), methods, stats, stats4, splines",NA,NA,"VGAMextra, MASS, mgcv","VGAMdata","GPL-3",NA,NA,NA,NA,"yes","4.2.1"
+"viridis","viridis","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.6.2",NA,"R (>= 2.10), viridisLite (>= 0.4.0)","stats, ggplot2 (>= 1.0.1), gridExtra",NA,"hexbin (>= 1.27.0), scales, MASS, knitr, dichromat,
+colorspace, raster, rasterVis, httr, mapproj, vdiffr, svglite
+(>= 1.2.0), testthat, covr, rmarkdown, rgdal, maps",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"viridisLite","viridisLite","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.0",NA,"R (>= 2.10)",NA,NA,"hexbin (>= 1.27.0), ggplot2 (>= 1.0.1), testthat, covr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"vroom","vroom","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.6.1",NA,"R (>= 3.4)","bit64, cli (>= 3.2.0), crayon, glue, hms, lifecycle (>=
+1.0.3), methods, rlang (>= 0.4.2), stats, tibble (>= 2.0.0),
+tidyselect, tzdb (>= 0.1.1), vctrs (>= 0.2.0), withr","cpp11 (>= 0.2.0), progress (>= 1.2.1), tzdb (>= 0.1.1)","archive, bench (>= 1.1.0), covr, curl, dplyr, forcats, fs,
+ggplot2, knitr, patchwork, prettyunits, purrr, rmarkdown,
+rstudioapi, scales, spelling, testthat (>= 2.1.0), tidyr,
+utils, waldo, xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"waldo","waldo","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4.0",NA,NA,"cli, diffobj (>= 0.3.4), fansi, glue, methods, rematch2, rlang
+(>= 1.0.0), tibble",NA,"covr, R6, testthat (>= 3.0.0), withr, xml2",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"webshot","webshot","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.5.4",NA,"R (>= 3.0)","magrittr, jsonlite, callr",NA,"httpuv, knitr, rmarkdown, shiny, testthat (>= 3.0.0)",NA,"GPL-2",NA,NA,NA,NA,"no","4.2.1"
+"whisker","whisker","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.4",NA,NA,NA,NA,"markdown",NA,"GPL-3",NA,NA,NA,NA,"no","4.2.1"
+"withr","withr","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.5.0",NA,"R (>= 3.2.0)","graphics, grDevices, stats",NA,"callr, covr, DBI, knitr, lattice, methods, rlang, rmarkdown
+(>= 2.12), RSQLite, testthat (>= 3.0.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.0"
+"xfun","xfun","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.31",NA,NA,"stats, tools",NA,"testit, parallel, codetools, rstudioapi, tinytex (>= 0.30),
+mime, markdown, knitr, htmltools, remotes, pak, rhub, renv,
+curl, jsonlite, rmarkdown",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"XML","XML","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","3.99-0.13",NA,"R (>= 4.0.0), methods, utils",NA,NA,"bitops, RCurl",NA,"BSD_3_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"xml2","xml2","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.3.3",NA,"R (>= 3.1.0)","methods",NA,"covr, curl, httr, knitr, magrittr, mockery, rmarkdown,
+testthat (>= 2.1.0)",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"xopen","xopen","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.0.0",NA,"R (>= 3.1)","processx",NA,"ps, testthat",NA,"MIT + file LICENSE",NA,NA,NA,NA,"no","4.2.1"
+"xtable","xtable","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8-4",NA,"R (>= 2.10.0)","stats, utils",NA,"knitr, plm, zoo, survival",NA,"GPL (>= 2)",NA,NA,NA,NA,"no","4.2.0"
+"xts","xts","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.12.1",NA,"zoo (>= 1.7-12)","methods","zoo","timeSeries, timeDate, tseries, chron, fts, tis, RUnit",NA,"GPL (>= 2)",NA,NA,NA,NA,"yes","4.2.0"
+"XVector","XVector","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","0.38.0",NA,"R (>= 4.0.0), methods, BiocGenerics (>= 0.37.0), S4Vectors (>=
+0.27.12), IRanges (>= 2.23.9)","methods, utils, tools, zlibbioc, BiocGenerics, S4Vectors,
+IRanges","S4Vectors, IRanges","Biostrings, drosophila2probe, RUnit",NA,"Artistic-2.0",NA,NA,NA,NA,"yes","4.2.1"
+"yaml","yaml","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.3.5",NA,NA,NA,NA,"RUnit",NA,"BSD_3_clause + file LICENSE",NA,NA,NA,NA,"yes","4.2.0"
+"zip","zip","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","2.2.2",NA,NA,NA,NA,"covr, processx, R6, testthat, withr",NA,"MIT + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"zlibbioc","zlibbioc","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.44.0",NA,NA,NA,NA,NA,NA,"Artistic-2.0 + file LICENSE",NA,NA,NA,NA,"yes","4.2.1"
+"zoo","zoo","/shared/space2/laporte/labo6_laporte1/Christophe/conda/conda_envs/CZ_R/lib/R/library","1.8-10",NA,"R (>= 3.1.0), stats","utils, graphics, grDevices, lattice (>= 0.20-27)",NA,"AER, coda, chron, fts, ggplot2 (>= 3.0.0), mondate, scales,
+stinepack, strucchange, timeDate, timeSeries, tis, tseries, xts",NA,"GPL-2 | GPL-3",NA,NA,NA,NA,"yes","4.2.0"
